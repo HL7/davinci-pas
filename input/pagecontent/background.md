@@ -90,14 +90,14 @@ All of the X12 Terminology is copyright of the X12 organization.  All of the cod
 The different components of the X12 ValueSet URLs can be interpreted as follows:
 
 1. valueset.x12.org
-2. TR3 ID, eg. x217, x215
-3. TR3 Version, eg. 005010
+2. TR3 ID, e.g., x217, x215
+3. TR3 Version, e.g., 005010
 4. 'request' or 'response'
-5. loop ID, eg. 2010EA
-6. segment ID, eg. NM1
-7. segment repetition, eg. 1
-8. data element position, eg. 06
-9. data subelement position, eg. 00
-9. data element number, eg. 1338
+5. loop ID, e.g., 2010EA
+6. segment ID, e.g., NM1
+7. segment repetition, e.g., 1
+8. data element position, e.g., 06
+9. data subelement position, e.g., 00
+9. data element number, e.g., 1338
 
 Thus any URL can be parsed to determine where to find the set of codes in the appropriate X12 Technical Report.
