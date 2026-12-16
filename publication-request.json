@@ -1,10 +1,10 @@
 {
   "package-id" : "hl7.fhir.us.davinci-pas",
-  "version" : "2.2.1",
-  "path" : "http://hl7.org/fhir/us/davinci-pas/2.2.1",
+  "version" : "2.2.2",
+  "path" : "http://hl7.org/fhir/us/davinci-pas/2.2.2",
   "status" : "trial-use",
   "mode" : "technical-correction",
   "sequence" : "STU 2",
-  "desc" : "STU 2.2.1 technical correction",
-  "descmd" : "STU 2.2.1 technical corrections.  See [list of changes](http://hl7.org/fhir/us/davinci-pas/2.2.1/changelog.html#release-221)"
+  "desc" : "STU 2.2.2 technical correction",
+  "descmd" : "STU 2.2.2 technical corrections.  See [list of changes](http://hl7.org/fhir/us/davinci-pas/2.2.2/changelog.html#release-222)"
 }

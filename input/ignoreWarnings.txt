@@ -207,3 +207,6 @@ INFORMATION: en/Requirements-fromNarrative.ai.html: The html source contains the
 # 2.2-24 US Core 3.1.1, 6.1.0 and 7.0.0 do not define DeviceRequest or NutritionOrder profiles, so there is no US Core profile to derive from.  A variance request will be submitted.
 US FHIR Usage rules require that all profiles on DeviceRequest derive from the core US profile%
 US FHIR Usage rules require that all profiles on NutritionOrder derive from the core US profile%
+
+# 2.2-25 Known problem with Requirements objects
+Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')

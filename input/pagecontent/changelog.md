@@ -1,5 +1,9 @@
 {% include changeLogIntro.md %}
 
+### Version = 2.2.2
+Here is a list of JIRA issues that were applied in this technical correction:
+
+
 ### Version = 2.2.1
 Minor technical correction that only changed formatting
 
