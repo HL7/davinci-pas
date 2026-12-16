@@ -274,7 +274,7 @@ To communicate updates clients will use the $submit operation to provide a [PAS 
 * §spec-71^client,payer:Entries added, modified, or cancelled compared to the immediately prior version of the Claim referenced in the Claim.related.claim element **SHALL** contain a [infoChanged extension](StructureDefinition-extension-infoChanged.html) within the Claim.item or the Claim.supportingInfo element.§ §spec-72^payer:The [infoChanged extension](StructureDefinition-extension-infoChanged.html) for added entries **SHALL** have a valueCode of `changed` and those for modified or deleted entries SHALL have a valueCode of `changed` (newly marking an item as canceled is considered a 'change').§ Entries that were previously added, modified or canceled will not be marked as changes unless they have been further changed in this version of the prior authorization.
 </div>
 
-###### Updated Request Example
+##### Updated Request Example
 An example of a updated request can be found at [Updated Homecare Request](Bundle-HomecareAuthorizationUpdateBundleExample.html) along with the [original Homecare Request](Bundle-HomecareAuthorizationBundleExample.html).
 
 #### Additional Notes
