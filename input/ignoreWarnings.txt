@@ -80,6 +80,7 @@ A definition could not be found for Canonical URL 'https://valueset.x12.org/x217
 A definition could not be found for Canonical URL 'https://valueset.x12.org/x217/005010/request/2000E/PWK/1/02/00/756'
 
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/756' could not be found, so the value set cannot be expanded
+Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/1365' could not be found, so the value set cannot be expanded
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/1136' could not be found, so the value set cannot be expanded
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/1321' could not be found, so the value set cannot be expanded
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://codesystem.x12.org/005010/889' could not be found, so the value set cannot be expanded
@@ -89,11 +90,9 @@ Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://c
 
 # 02 External code systems that are not available from the tx server
 A definition for CodeSystem 'https://www.nubc.org/CodeSystem/RevenueCodes' could not be found, so the code cannot be validated%
-Error from https://tx.fhir.org/r4: Error: The code system definition for http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets has no content property, so this expansion cannot be performed
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/RevenueCodes' could not be found, so the value set cannot be expanded
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/icd9cm' could not be found, so the value set cannot be expanded
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/TypeOfBill' could not be found, so the value set cannot be expanded
-Error from https://tx.fhir.org/r4: Error: The code System "http://www.ama-assn.org/go/cpt" has a grammar, and cannot be enumerated directly
 
 
 # 03 The Bundle slices are open-ended with only one requirement - that there be a Claim or ClaimResponse entry, depending on the profile.  All the other entries can be whatever.
@@ -111,15 +110,15 @@ A definition for CodeSystem 'https://www.nubc.org/CodeSystem/PriorityTypeOfAdmit
 A definition for CodeSystem 'https://www.nubc.org/CodeSystem/PointOfOrigin' could not be found, so the code cannot be validated
 
 # 06 Variance Request from CGP for the profiles that are not derived from US Core - https://jira.hl7.org/browse/FHIR-42953
-US FHIR Usage rules require that all profiles on ServiceRequest derive from one of the base US profiles%
+US FHIR Usage rules require that all profiles on ServiceRequest derive from the core US profile%
 
 # 07 Reference to draft or deprecated items - also a temporary PAS code system was defined that will be reviewed later.
 The resource status 'draft' and the standards status 'trial-use' may not be consistent and should be reviewed
 Reference to draft CodeSystem http://hl7.org/fhir/us/davinci-pas/CodeSystem/PASTempCodes%
 Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 Reference to deprecated ValueSet http://hl7.org/fhir/5.0/ValueSet/jurisdiction|5.0.0
-Reference to draft CodeSystem http://hl7.org/fhir/task-status|4.0.1
-Reference to draft CodeSystem http://hl7.org/fhir/remittance-outcome|5.0.0
+Reference to draft CodeSystem http://hl7.org/fhir/task-status|4.0.1%
+Reference to draft CodeSystem http://hl7.org/fhir/remittance-outcome|4.0.1%
 
 # 08 For the given identifier slices the pattern will apply to all repeats
 The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
@@ -148,30 +147,23 @@ DA VINCI: The How to Read page (background.html) needs to include a reference to
 No definition could be found for URL value 'urn:trnorg:9012345678'
 
 # 2.2-02 The three versions of US Core that we depend on (3.1.0, 6.1.0, and 7.0.0) are all cited in regulation.  A future version of the PAS guide may use 8.0.0 if it is cited in regulation.
-The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is 8.0.1. This reference is getting old and the more recent version should be considered
+The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08%
 
 # 2.2-03 We can confirm that the profile complies with 3.1.1 and/or 6.1.0
-The validator cannot confirm that this profile complies with the claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|3.1.1'
-The validator cannot confirm that this profile complies with the claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|6.1.0'
+The validator cannot confirm that this profile complies with the claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|3.1.1'%
+The validator cannot confirm that this profile complies with the claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter|6.1.0'%
 
 # 2.2-03a The profile adds some constraints to US-Core 7.0.0 which is compatible with US-Core 6.1.0 so this is a false error - see zulip thread https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Problem.20with.20'compliesWith'.20and.20US.20Core.20profiles.3F/with/576703617
 
-This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0' 
+This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0'%
 
 # 2.2-04 With new pinning rules, a number of artifacts are new pinned to specific versions
 Pinned the version of %
 There are multiple different potential matches for the url%
 
-# 2.2-05 The US Core Organization profile marks the identifier as must-support but then has two slices that are not.
-The slice 'CLIA' on path 'Organization.identifier' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
-The slice 'NAIC' on path 'Organization.identifier' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
-
-# 2.2-06 The US Core DocumentReference profile marks the category as must-support but the uscore slice is not.
-The slice 'uscore' on path 'DocumentReference.category' is not marked as 'must-support' which is not consistent with the element that defines the slicing, where 'must-support' is true
-
 # 2.2-07 US Core uses minValueSet and maxValueSet on its profiles
-INFORMATION: StructureDefinition/profile-beneficiary: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.3.0-ballot-tc1 is deprecated with the note: 'Use additionalBinding extension or element instead'
-INFORMATION: StructureDefinition/profile-documentreference: StructureDefinition.snapshot.element[13].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-minValueSet|5.3.0-ballot-tc1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/profile-beneficiary: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/profile-documentreference: StructureDefinition.snapshot.element[13].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-minValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 
 # 2.2-09 Using the only published of the r4 Subscriptions backport IG
 The ImplementationGuide is based on FHIR version 4.0.1 but package hl7.fhir.uv.subscriptions-backport.r4#1.1.0 is based on FHIR version 4.0.0. In general, this version mismatch should be avoided - some tools will try to make this work with variable degrees of success, but others will not even try
@@ -185,7 +177,7 @@ WARNING: DA VINCI: The How to Read page (background.html) needs to include a ref
 The property 'abstract' has no definition in CodeSystem.property. Many terminology tools won't know what to do with it
 
 # 2.2-16 The base Subscription resource uses the regex extension
-INFORMATION: StructureDefinition/profile-subscription: StructureDefinition.snapshot.element[17].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.3.0-ballot-tc1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+INFORMATION: StructureDefinition/profile-subscription: StructureDefinition.snapshot.element[17].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
 
 # 2.2-17 These are not conformance statements
 INFORMATION: en/conformance.html: The html source contains the word 'SHALL' but it is not in a text phrase marked as a conformance clause: 'This implementation guide uses specific terminology such as SHALL, SHOULD, MAY to flag statements that have relevance for the evaluation of conformance with the guide.  As well, profiles in this implementation guide make use of the mustSupport element.  Base expectations for the interpretation of these terms are set in the FHIR core specification and general Da Vinci-wide expectations are defined in HRex.  A summary of all such conformance statements found in this implementation guide can be found here.'
@@ -198,3 +190,20 @@ WARNING: Bundle/SurgicalRequestBundleExample: Bundle.entry[0].resource/*Claim/Su
 # 2.2-19. These releases didn't have any associated tracker items
 WARNING: DA VINCI: The Change Log page (changelog.html) does not include any Jira tracker items links for the section with title Version = 2.2.1
 WARNING: DA VINCI: The Change Log page (changelog.html) does not include any Jira tracker items links for the section with title Version = 2.2.0
+
+# 2.2-20 The types of these Subscription notification parameters are defined by the Subscriptions R5 Backport IG
+The parameter 'subscription' has the same name as a parameter for at least one operation in the core specification%
+The parameter 'topic' has the same name as a parameter for at least one operation in the core specification%
+
+# 2.2-21 These value sets draw on large code systems, so only a subset of the expansion is displayed
+The value set expansion is too large, and only a subset has been displayed
+
+# 2.2-22 NUBC Point of Origin is the appropriate code system for the admission source in the US
+None of the codings provided are in the value set 'Admit source' (http://hl7.org/fhir/ValueSet/encounter-admit-source|4.0.1), and a coding is recommended to come from this value set (codes = https://www.nubc.org/CodeSystem/PointOfOrigin#5)
+
+# 2.2-23 This is in a page generated by the IG Publisher and the flagged phrase is empty
+INFORMATION: en/Requirements-fromNarrative.ai.html: The html source contains the word 'SHALL NOT' but it is not in a text phrase marked as a conformance clause: ''
+
+# 2.2-24 US Core 3.1.1, 6.1.0 and 7.0.0 do not define DeviceRequest or NutritionOrder profiles, so there is no US Core profile to derive from.  A variance request will be submitted.
+US FHIR Usage rules require that all profiles on DeviceRequest derive from the core US profile%
+US FHIR Usage rules require that all profiles on NutritionOrder derive from the core US profile%
