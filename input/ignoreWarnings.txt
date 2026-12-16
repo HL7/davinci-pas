@@ -89,10 +89,6 @@ Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://c
 
 # 02 External code systems that are not available from the tx server
 A definition for CodeSystem 'https://www.nubc.org/CodeSystem/RevenueCodes' could not be found, so the code cannot be validated%
-Unknown Code 'B4184' in the CodeSystem 'http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' version '2025-01' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-Unknown Code '99212' in the CodeSystem 'http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' version '2025-01' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-Unknown Code 'B4190' in the CodeSystem 'http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' version '2025-01' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
-Unknown Code '33510' in the CodeSystem 'http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets' version '2025-01' - note that the code system is labeled as a fragment, so the code may be valid in some other fragment
 Error from https://tx.fhir.org/r4: Error: The code system definition for http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets has no content property, so this expansion cannot be performed
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'https://www.nubc.org/CodeSystem/RevenueCodes' could not be found, so the value set cannot be expanded
 Error from https://tx.fhir.org/r4: Error: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/icd9cm' could not be found, so the value set cannot be expanded
