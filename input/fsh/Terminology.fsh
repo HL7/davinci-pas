@@ -22,7 +22,7 @@ Description: "Codes temporarily defined as part of the PAS implementation guide.
 // Metric data source
 * #provider-src            "Provider-sourced"                  "The metric information was captured from the provider system's perspective"
 * #payer-src               "Payer-sourced"                     "The metric information was captured from the payer system's perspective"
-* #intermediary-src        "Intermediary-sourced"                     "The metric information was captured from the intermediary system's perspective"
+* #intermediary-src        "Intermediary-sourced"              "The metric information was captured from the intermediary system's perspective"
 
 // PAS Information Change Mode
 * #changed "Changed" "Previously sent information has been changed."

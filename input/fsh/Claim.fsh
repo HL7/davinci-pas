@@ -217,10 +217,10 @@ RuleSet: CommonClaimElements
 * supportingInfo[AdditionalInformation].value[x] 1..1 MS
 * supportingInfo[AdditionalInformation].value[x] only Reference( PASDocumentReference or
 																$USCoreQuestionnaireResponse or 
-																$USCoreAllergyIntolerence or 
+																$USCoreAllergyIntolerance or 
 																$USCoreConditionEncounterDiagnosis or
 																$USCoreConditionProblemsandHealthConcerns or
-																$USCoreDiagnositicReportforLaboratoryResults or
+																$USCoreDiagnosticReportLab or
 																$USCoreImmunization or
 																$USCoreMedicationRequest or
 																$USCoreProcedure or

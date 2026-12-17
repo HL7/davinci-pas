@@ -1,12 +1,11 @@
 // Profiles
 
-Alias:   $USCoreAllergyIntolerence = http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance|7.0.0
+Alias:   $USCoreAllergyIntolerance = http://hl7.org/fhir/us/core/StructureDefinition/us-core-allergyintolerance|7.0.0
 Alias:   $USCoreCondition = http://hl7.org/fhir/us/core/StructureDefinition/us-core-condition
 Alias:   $USCoreConditionEncounterDiagnosis = http://hl7.org/fhir/us/core/StructureDefinition/us-core-condition-encounter-diagnosis|7.0.0
 Alias:   $USCoreConditionProblemsandHealthConcerns = http://hl7.org/fhir/us/core/StructureDefinition/us-core-condition-problems-health-concerns
 Alias:   $USCoreCoverage = http://hl7.org/fhir/us/core/StructureDefinition/us-core-coverage
 Alias:   $USCoreDiagnosticReportLab = http://hl7.org/fhir/us/core/StructureDefinition/us-core-diagnosticreport-lab
-Alias:   $USCoreDiagnositicReportforLaboratoryResults = http://hl7.org/fhir/us/core/StructureDefinition/us-core-diagnosticreport-lab
 Alias:   $USCoreDocumentReference = http://hl7.org/fhir/us/core/StructureDefinition/us-core-documentreference
 Alias:   $USCoreEncounter = http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter
 Alias:   $USCoreImmunization = http://hl7.org/fhir/us/core/StructureDefinition/us-core-immunization

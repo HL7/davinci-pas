@@ -9,7 +9,7 @@ The following drawing demonstrates the PAS Workflow exchanges between an integra
 </figure>
 {::options parse_block_html="true" /}
 
- 
+
 The following drawing provides additional detail regarding the exchanges between a Provider ePA Coordinator, multiple Provider HIT systems and the payer.  The boxes below the workflow drawing indicate the activities of the various components. From left to right: 1) the Provider HIT systems, 2) the Provider ePA coordinator, and 3) the Payer HIT. The numbered workflow in the Provider ePA Coordinator indicates the inputs from the example Provider HIT systems that are involved in creating the exchanges between the Provider HIT and the Intermediary. This includes:
 
 1. Initiating PAS
@@ -19,7 +19,7 @@ The following drawing provides additional detail regarding the exchanges between
 5. Sending status updates (including updates and cancels)
 6. Receiving decisions (for PACS systems, if necessary)
 7. Retrieving documentation based on feedback in the X12 278 PWK01 or HI LOINC codes
- 
+
 {::options parse_block_html="false" /}
 <figure>
   <img style="padding-top:0;padding-bottom:30px" width="800px" src="epadetail.svg" alt="Provider ePA Coordinator Detail"/>
@@ -45,7 +45,7 @@ The table briefly describes each action along with:
 * Provider API requirements
 * ePA Coordinator API requirements
 * Comments regarding each transaction 
- 
+
 {::options parse_block_html="false" /}
 <figure>
   <img style="padding-top:0;padding-bottom:30px" width="800px" src="epainteractions.svg" alt="PAS/CDex Provider HIT / ePA Coordinator Interactions"/>

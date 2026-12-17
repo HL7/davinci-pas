@@ -106,8 +106,7 @@ Title: "Delivery Pattern"
 Description: "A code representing the specific delivery of a service being requested"
 * value[x] only CodeableConcept
 * valueCodeableConcept from https://valueset.x12.org/x217/005010/request/2000F/HSD/1/08/00/679 (required)
-* valueCodeableConcept  ^binding.description = "Codes that specify the time for routine shipments or deliveries
-. These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
+* valueCodeableConcept  ^binding.description = "Codes that specify the time for routine shipments or deliveries . These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * ^context[+].type = #element
 * ^context[=].expression = "Request"
 * ^context[+].type = #element

@@ -98,6 +98,6 @@ The different components of the X12 ValueSet URLs can be interpreted as follows:
 7. segment repetition, e.g., 1
 8. data element position, e.g., 06
 9. data subelement position, e.g., 00
-9. data element number, e.g., 1338
+10. data element number, e.g., 1338
 
 Thus any URL can be parsed to determine where to find the set of codes in the appropriate X12 Technical Report.

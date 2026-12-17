@@ -101,7 +101,7 @@ This element does not match any known slice defined in the profile http://hl7.or
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-pas/StructureDefinition/profile-pas-inquiry-request-bundle%
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-pas/StructureDefinition/profile-pas-inquiry-response-bundle%
 
-# 04 The Coverage relationship slice is for X12 codes that can be verified to belong
+# 04 The Coverage relationship slice is for X12 codes, which cannot be verified to belong to the value set for the slice
 This element does not match any known slice defined in the profile http://hl7.org/fhir/us/davinci-pas/StructureDefinition/profile-coverage%
 
 # 05 Code systems that are not available in the terminology server
@@ -144,7 +144,7 @@ DA VINCI: The How to Read page (background.html) needs to include a reference to
 # 2.2-01 We are following the recommended way of identifying an X12 TRN identifier.
 No definition could be found for URL value 'urn:trnorg:9012345678'
 
-# 2.2-02 The three versions of US Core that we depend on (3.1.0, 6.1.0, and 7.0.0) are all cited in regulation.  A future version of the PAS guide may use 8.0.0 if it is cited in regulation.
+# 2.2-02 The three versions of US Core that we depend on (3.1.1, 6.1.0, and 7.0.0) are all cited in regulation.  A future version of the PAS guide may use 8.0.0 if it is cited in regulation.
 The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08%
 
 # 2.2-02a We use a single code (payerid) from CARIN BB, which is unchanged in 2.2.0. We are staying on 2.0.0 for this technical correction, which is the version already used by CDex 2.1.0.
@@ -158,7 +158,7 @@ The validator cannot confirm that this profile complies with the claimed profile
 
 This profile does not comply with claimed profile 'http://hl7.org/fhir/us/core/StructureDefinition/us-core-medicationrequest|6.1.0'%
 
-# 2.2-04 With new pinning rules, a number of artifacts are new pinned to specific versions
+# 2.2-04 With new pinning rules, a number of artifacts are now pinned to specific versions
 Pinned the version of %
 There are multiple different potential matches for the url%
 
@@ -166,7 +166,7 @@ There are multiple different potential matches for the url%
 INFORMATION: StructureDefinition/profile-beneficiary: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 INFORMATION: StructureDefinition/profile-documentreference: StructureDefinition.snapshot.element[13].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-minValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 
-# 2.2-09 Using the only published of the r4 Subscriptions backport IG
+# 2.2-09 Using the only published version of the R4 Subscriptions Backport IG
 The ImplementationGuide is based on FHIR version 4.0.1 but package hl7.fhir.uv.subscriptions-backport.r4#1.1.0 is based on FHIR version 4.0.0. In general, this version mismatch should be avoided - some tools will try to make this work with variable degrees of success, but others will not even try
 This IG is version 4.0.1, while the IG 'hl7.fhir.uv.subscriptions-backport.r4' is from version 4.0.0
 
