@@ -13,7 +13,7 @@
         }
     ],
     "name": "PASLOINCAttachmentCodesValueSet",
-    "title": "PAS LOINC Attachment Codes Value Set",
+    "title": "PAS LOINC Attachment Codes",
     "status": "active",
     "experimental": false,
     "date": "2022-06-29",

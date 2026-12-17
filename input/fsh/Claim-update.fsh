@@ -124,7 +124,7 @@ Description: "Used to provide the last code in a series of codes for the service
 Extension: EPSDTIndicator
 Id: extension-epsdtIndicator
 Title: "EPSDT Indicator"
-Description: "An indicator of whether early and periodic screen for diagnosis and treatment of children is involved."
+Description: "An indicator of whether Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) services for children is involved."
 * value[x] only boolean
 * ^context[+].type = #element
 * ^context[=].expression = "Claim.item"
@@ -162,7 +162,7 @@ Description: "A code specifying the level of care provided by a nursing home fac
 Extension: RevenueUnitRateLimit
 Id: extension-revenueUnitRateLimit
 Title: "Revenue Unit Rate Limit"
-Description: "The limit on the rate per unit of revenue for hospital accomodation. (SV206)"
+Description: "The limit on the rate per unit of revenue for hospital accommodation. (SV206)"
 * value[x] only decimal
 * ^context[+].type = #element
 * ^context[=].expression = "Claim.item"
@@ -248,7 +248,7 @@ Description: "A code indicating how the piece of information has changed."
 Extension: InfoCancelledFlag
 Id: modifierextension-infoCancelled
 Title: "Information Cancelled Flag"
-Description: "A flag indicating whether the piece of information was cancelled."
+Description: "A flag indicating whether the piece of information was canceled."
 * . ^isModifier = true
 * . ^isModifierReason = "Indicates that this piece of information is not to be used."
 * value[x] only boolean

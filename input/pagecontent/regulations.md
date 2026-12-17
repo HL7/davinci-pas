@@ -88,7 +88,7 @@ The following is an excerpt from the CFR providing the use a business associate 
 >>> (1) Comply with all applicable requirements of this part. 
 >>> (2) Require any agent or subcontractor to comply with all applicable requirements of this part. 
 
-Note: Covered entity may satisfy the transaction requirements through the use of business associate or clearing house that then has the obligation to use the standard
+Note: Covered entity may satisfy the transaction requirements through the use of business associate or clearinghouse that then has the obligation to use the standard
 
 ---
 

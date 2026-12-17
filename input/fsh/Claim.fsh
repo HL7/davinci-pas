@@ -20,7 +20,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 * identifier.system ^short = "SHOULD use a scheme of 'urn:trnorg:<TRN03>'"
 * status MS
 * status = #active
-* status ^short = "This is fixed to active even if the CertificationType is indicating that the Claim is to be cancelled as it reflects that status of this instance and not the overall Claim"
+* status ^short = "This is fixed to active even if the CertificationType is indicating that the Claim is to be canceled as it reflects that status of this instance and not the overall Claim"
 * type from ClaimTypes
 * type ^short = "This is used as a high-level mapping of the X12 UM03 field"
 * use MS
@@ -102,7 +102,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 * item.extension[certificationType] ^short = "A code representing the type of certification being requested (UM02)"
 * item.extension[productOrServiceCodeEnd] ^short = "Used to provide the last code in a series of codes for the service being requested."
 * item.sequence MS
-  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, eg the Claim, ClaimResponse, ClaimUpdate, ClaimUpdateResponse"
+  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, eg the Claim, ClaimResponse, and Claim Update and its ClaimResponse"
 * item.careTeamSequence MS
 * item.diagnosisSequence MS
 * item.informationSequence MS
@@ -197,10 +197,10 @@ RuleSet: CommonClaimElements
 * item.extension[nursingHomeResidentialStatus].valueCodeableConcept MS
 * item.extension[nursingHomeResidentialStatus].valueCodeableConcept from https://valueset.x12.org/x217/005010/request/2000F/SV2/1/09/00/1345 (required)
 * item.extension[nursingHomeResidentialStatus].valueCodeableConcept  ^binding.description = "Codes specifying the status of a nursing home resident at the time of service. These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
-* item.extension[epsdtIndicator] ^short = "An indicator of whether early and periodic screen for diagnosis and treatment of children is involved."
+* item.extension[epsdtIndicator] ^short = "An indicator of whether Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) services for children is involved."
 * item.extension[nursingHomeResidentialStatus] ^short = "A code specifying the status of a nursing home resident at the time of service. (SV209)"
 * item.extension[nursingHomeLevelOfCare] ^short = "A code specifying the level of care provided by a nursing home facility. (SV120, SV210)"
-* item.extension[revenueUnitRateLimit] ^short = "The limit on the rate per unit of revenue for hospital accomodation. (SV206)"
+* item.extension[revenueUnitRateLimit] ^short = "The limit on the rate per unit of revenue for hospital accommodation. (SV206)"
 * item.extension[requestedService] ^short = "The details of the service being requested."
 * item.category 1..1 MS
 * item.category ^short = "Since PAS requests only have item-level information, a category is required for conformance with the X12 278 request."

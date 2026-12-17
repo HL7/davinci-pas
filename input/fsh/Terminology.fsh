@@ -47,7 +47,7 @@ Description: "Codes temporarily defined as part of the PAS implementation guide.
 * #CDEX "CDex Submit-Attachment" "Via a CDex Submitt-Attachment operation"
 
 // PAS Task Codes
-* #attachment-request-code "Attach Request Code" "Attachments are identified by LOINC or PWK01 codes"
+* #attachment-request-code "Attachment Request Code" "Attachments are identified by LOINC or PWK01 codes"
 * #attachment-request-questionnaire "Attachment Request Questionnaire" "Attachments are identified by a questionnaire"
 
 * #priorAuthorization "Prior Authorization Information Request" "Additional information is needed to determine response for a prior authorization"
@@ -73,14 +73,14 @@ Description: "The code for the task that is request additional information."
 
 
 ValueSet: PASInformationChangeMode
-Title: "PAS Information Change Mode Value Set"
+Title: "PAS Information Change Mode"
 Description: "The mode by which a piece of information has changed."
 * ^experimental = false
 * PASTempCodes#changed
 * PASTempCodes#added
 
 ValueSet: PASSupportingInfoType
-Title: "PAS Supporting Info Type Value Set"
+Title: "PAS Supporting Info Type"
 Description: "Types of supporting information for a Prior Authorization Claim."
 * ^experimental = false
 * PASTempCodes#patientEvent
@@ -90,7 +90,7 @@ Description: "Types of supporting information for a Prior Authorization Claim."
 * PASTempCodes#freeFormMessage
 
 ValueSet: PASCommunicationRequestMedium
-Title: "PAS Communication Medium Value Set"
+Title: "PAS Communication Medium"
 Description: "Types of channels that a communication request can be made"
 * ^experimental = false
 * ^copyright = "These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
@@ -109,28 +109,28 @@ Description: "Categories for conformance statements found in the PAS IG"
 X12 ValueSets
 */
 ValueSet: AHANUBCRevenueCodes
-Title: "AHA NUBC Revenue Value Set"
-Description: "These codes are used to convey specific accomodation, ancillary service or unique billing calculations or arrangements. They are listed within the UB-04 Data Specifications Manual and maintained by the National Uniform Billing Committee (NUBC)."
+Title: "AHA NUBC Revenue"
+Description: "These codes are used to convey specific accommodation, ancillary service or unique billing calculations or arrangements. They are listed within the UB-04 Data Specifications Manual and maintained by the National Uniform Billing Committee (NUBC)."
 * ^experimental = false
 * ^copyright = "The Official UB-04 Data Specifications Manual, copyrighted by the American Hospital Association, is the only official source of UB-04 billing information adopted by the National Uniform Billing Committee. No other publication—governmental or private/commercial—can be considered authoritative.  See their website for licensing terms and conditions."
 * codes from system https://www.nubc.org/CodeSystem/RevenueCodes
 
 ValueSet: X12278RejectReasonCodes
-Title: "X12 278 Reject Reason Value Set"
+Title: "X12 278 Reject Reason"
 Description: "The complete set of codes that are used to indicate the reason why something was rejected."
 * ^experimental = false
 * ^copyright = "These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * codes from system https://codesystem.x12.org/005010/901
 
 ValueSet: X12278FollowUpActionCodes
-Title: "X12 278 Follow Up Action Value Set"
+Title: "X12 278 Follow Up Action"
 Description: "The complete set of codes that are used to indicate any follow-up actions that are allowed for a reject reason."
 * ^experimental = false
 * ^copyright = "These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * codes from system https://codesystem.x12.org/005010/889
 
 ValueSet: X12278DiagnosisCodes
-Title: "X12 278 Diagnosis Code Value Set"
+Title: "X12 278 Diagnosis Code"
 Description: "The complete set of codes that can be used to convey a patient diagnosis.  This includes codes from ICD-10-CM, ICD-9-CM and Diagnosis Related Group codes."
 * ^experimental = false
 * codes from system http://terminology.hl7.org/CodeSystem/icd9cm
@@ -140,7 +140,7 @@ Description: "The complete set of codes that can be used to convey a patient dia
 * codes from system http://uri.hddaccess.com/cs/aprdrg
 
 ValueSet: X12278DiagnosisType
-Title: "X12 278 Diagnosis Type Value Set"
+Title: "X12 278 Diagnosis Type"
 Description: "This set of codes is used to identify the type of diagnosis that is being conveyed in the prior authorization."
 * ^experimental = false
 * PASTempCodes#admitting
@@ -148,7 +148,7 @@ Description: "This set of codes is used to identify the type of diagnosis that i
 * PASTempCodes#patientreasonforvisit
 
 ValueSet: X12278LocationType
-Title: "X12 278 Health Care Service Location Type Value Set"
+Title: "X12 278 Health Care Service Location Type"
 Description: "This set of codes identifies where services were, or may be, performed.  The codes are taken from NUBC Bill Type and from CMS Place of Service codes."
 * ^experimental = false
 * codes from system https://www.nubc.org/CodeSystem/TypeOfBill

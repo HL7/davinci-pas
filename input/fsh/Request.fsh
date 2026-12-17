@@ -37,7 +37,7 @@ Profile: PASNutritionOrder
 Parent: NutritionOrder
 Id: profile-nutritionorder
 Title: "PAS Nutrition Order"
-Description: "PAS constraint on Nutrition Order resource for elements relevant to the ordering of nutrition on a prior authorization request"
+Description: "PAS constraints on NutritionOrder resource mandating support for elements relevant to the ordering of nutrition on a prior authorization request"
 * extension contains http://hl7.org/fhir/us/davinci-crd/StructureDefinition/ext-coverage-information named coverage 0..1 MS
 * intent MS
 * intent = #order (exactly)

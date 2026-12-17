@@ -191,7 +191,7 @@ pages:
 menu:
   IG Home: index.html
   Background:
-    Reading this IG: background.html
+    Reading This IG: background.html
     Use Cases: usecases.html
     Project and Participants: credits.html
     ePA Coordinator: epaWorkflow.html
@@ -199,7 +199,7 @@ menu:
     Conformance Expectations: conformance.html
     Conformance Details: conformancedetails.html
     Technical Specification: specification.html
-    Request for Additional Info: additionalinfo.html
+    Request for Additional Information: additionalinfo.html
     HIPAA Regulations: regulations.html
     Privacy, Safety, and Security: privacy.html
     Metrics: metrics.html

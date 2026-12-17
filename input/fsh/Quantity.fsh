@@ -2,7 +2,7 @@ Profile: PASQuantity
 Parent: SimpleQuantity
 Id: profile-quantity
 Title: "PAS Quantity"
-Description: "Constraints and extensions on SimpleQuantity which restricts the units."
+Description: "Constraints on SimpleQuantity that restrict the units."
 * value 1..1 MS
 * unit 0..1 MS
 * code 0..1 MS

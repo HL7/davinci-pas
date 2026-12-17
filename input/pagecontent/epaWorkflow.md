@@ -34,8 +34,8 @@ The following graphic and associated table provides an example of the type of in
 3)	Receiving the decision
 4)	Subscribing to updates
 5)	Sending status updates (including updates and cancels)
-6)	Receiving decisions 
-7)	Retrieving documentation based on feedback in the X12 278 PWK01 or LOINC codes
+6)	Receiving decisions (for PACS systems, if necessary)
+7)	Retrieving documentation based on feedback in the X12 278 PWK01 or HI LOINC codes
 The table briefly describes each action along with:
 •	Provider systems impacted, 
 •	Provider API requirements

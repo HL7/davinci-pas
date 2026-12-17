@@ -1,6 +1,6 @@
 Instance: ClaimSubmitOperation
 InstanceOf: OperationDefinition
-Description: "This operation is used to submit a PreAuthorization Claim Request for adjudication as a Bundle containing the PASClaimRequest and other referenced resources for processing. The only input parameter is the single Bundle resource with a PASClaimRequest instance (along with other referenced resources) and the only output is a single Bundle with a PASClaimResponse (and other referenced resources) or an OperationOutcome resource.  This is a variant of the FHIR Core Claim $submit operation."
+Description: "This operation is used to submit a PreAuthorization Claim Request for adjudication as a Bundle containing a PAS Claim (or PAS Claim Update) and other referenced resources for processing. The only input parameter is the single Bundle resource with a PAS Claim (or PAS Claim Update) instance (along with other referenced resources) and the only output is a single Bundle with a PASClaimResponse (and other referenced resources) or an OperationOutcome resource.  This is a variant of the FHIR Core Claim $submit operation."
 Usage: #definition
 
 * id = "Claim-submit"
@@ -9,7 +9,7 @@ Usage: #definition
 * title = "Submit a Prior Authorization Request for adjudication"
 * status = #active
 * kind = #operation
-* description = "This operation is used to submit a PreAuthorization Claim Request for adjudication as a Bundle containing the PASClaimRequest and other referenced resources for processing. The only input parameter is the single Bundle resource with a PASClaimRequest instance (along with other referenced resources) and the only output is a single Bundle with a PASClaimResponse (and other referenced resources) or an OperationOutcome resource.  This is a variant of the FHIR Core Claim $submit operation."
+* description = "This operation is used to submit a PreAuthorization Claim Request for adjudication as a Bundle containing a PAS Claim (or PAS Claim Update) and other referenced resources for processing. The only input parameter is the single Bundle resource with a PAS Claim (or PAS Claim Update) instance (along with other referenced resources) and the only output is a single Bundle with a PASClaimResponse (and other referenced resources) or an OperationOutcome resource.  This is a variant of the FHIR Core Claim $submit operation."
 * code = #submit
 * base = "http://hl7.org/fhir/OperationDefinition/Claim-submit"
 * resource = #Claim
@@ -42,7 +42,7 @@ Usage: #definition
 * title = "Search for a Prior Authorization Response by example"
 * status = #active
 * kind = #operation
-* description = "This operation is used to make a search for a Prior Authorization Response by example.  This Prior Authorization $inquire operation is a query-by-example that follows the X12 278 Inquiry rules.  The only input parameter is the single Bundle resource with a PASClaimInquiry instance (along with other referenced resources) and the output is a Parameters object with 0..* Claim Inquiry Response Bundles included as the query results."
+* description = "This operation is used to make a search for a Prior Authorization Response by example for a previously-submitted PreAuthorization.  This Prior Authorization $inquire operation is a query-by-example that follows the X12 278 Inquiry rules.  The only input parameter is the single Bundle resource with a PASClaimInquiry instance (along with other referenced resources) and the output is a Parameters object with 0..* Claim Inquiry Response Bundles included as the query results."
 * code = #inquire
 * base = "http://hl7.org/fhir/OperationDefinition/Claim-submit"
 * resource = #Claim

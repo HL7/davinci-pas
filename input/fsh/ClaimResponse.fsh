@@ -2,7 +2,7 @@ Profile: PASClaimResponseBase
 Parent: ClaimResponse
 Id: profile-claimresponse-base
 Title: "PAS Claim Response Base"
-Description: "PAS constraints on ClaimResponse resource that are common to both the request and the inquiry."
+Description: "PAS constraints on ClaimResponse resource that are common to both the response and the inquiry response."
 * ^abstract = true
 * . ^short = "Response to a preauthorization"
 * extension contains TransmissionIdentifiers named transmissionIdentifiers 0..1 MS
@@ -48,7 +48,7 @@ Description: "PAS constraints on ClaimResponse resource that are common to both 
 * item.extension[admissionDates] ^short = "The authorized admission dates for this item."
 * item.extension[dischargeDate] ^short = "The authorized discharge date for this item."
 * item.itemSequence MS
-  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, eg the Claim, ClaimResponse, ClaimUpdate, ClaimUpdateResponse"
+  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, eg the Claim, ClaimResponse, and Claim Update and its ClaimResponse"
   * ^comment = "Each item returned on the PAS ClaimResponse SHALL echo the same item sequence number as that same item had on the Claim. The item.sequence element SHALL serve as the main tracing identifier of items throughout requests and responses."
 * item.adjudication MS
 * item.adjudication.extension contains ReviewAction named reviewAction 0..1 MS
@@ -118,7 +118,7 @@ Profile: PASClaimResponse
 Parent: PASClaimResponseBase
 Id: profile-claimresponse
 Title: "PAS Claim Response"
-Description: "PAS constraints on Claim resource mandating support for elements relevant to the response of a prior authorization request"
+Description: "PAS constraints on ClaimResponse resource mandating support for elements relevant to the response of a prior authorization request"
 * . ^short = "Response to a preauthorization"
 * item.extension contains CommunicatedDiagnosis named communicatedDiagnosis 0..* MS
 * item.extension[communicatedDiagnosis] ^short = "A code representing the diagnosis that is relevant to the preauthorization."
@@ -258,7 +258,7 @@ Title: "Authorized Provider Type"
 Description: "The type of provider who has been authorized to provide this item."
 * value[x] only CodeableConcept
 * valueCodeableConcept from https://valueset.x12.org/x217/005010/response/2010EA/NM1/1/01/00/98 (required)
-* valueCodeableConcept ^binding.description = "Code identifying an organization entity, a physical location, property or an individual. These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
+* valueCodeableConcept ^binding.description = "Codes identifying an organizational entity, a physical location, property or an individual. These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * ^context[+].type = #element
 * ^context[=].expression = "ClaimResponse.addItem.provider"
 * ^context[+].type = #element
@@ -288,7 +288,7 @@ Profile: PASClaimInquiryResponse
 Parent: PASClaimResponseBase
 Id: profile-claiminquiryresponse
 Title: "PAS Claim Inquiry Response"
-Description: "PAS constraints on Claim resource mandating support for elements relevant to the response of an inquiry for details of previous authorizations."
+Description: "PAS constraints on ClaimResponse resource mandating support for elements relevant to the response of an inquiry for details of previous authorizations."
 * . ^short = "Response to a preauthorization query"
 * item.extension contains CommunicatedDiagnosis named communicatedDiagnosis 0..1 MS
 * item.extension[communicatedDiagnosis] ^short = "A code representing the diagnosis that is relevant to the preauthorization."

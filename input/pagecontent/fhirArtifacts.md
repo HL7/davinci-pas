@@ -18,7 +18,7 @@ Many of the profiles are based on US Core 7.0.0 while also declaring conformance
 
 #### Capability Statements
 * [EHR PAS Capabilities](CapabilityStatement-EHRCapabilities.html) - Required for EHRs participating in a PAS Exchange
-* [Intermediary PAS Capabilities](CapabilityStatement-IntermediaryCapabilities.html) - Required for Intermediaries (and/or Payors) participating in a PAS Exchange
+* [Intermediary PAS Capabilities](CapabilityStatement-IntermediaryCapabilities.html) - Required for Intermediaries (and/or Payers) participating in a PAS Exchange
 
 #### Operation Definitions
 * [Submit a Prior Authorization Request for Adjudication](OperationDefinition-Claim-submit.html) - {{site.data.OperationDefinition-Claim-submit.description}}
@@ -27,14 +27,14 @@ Many of the profiles are based on US Core 7.0.0 while also declaring conformance
 #### Metrics Logical Model
 * [PAS Metric Data Logical Model](StructureDefinition-PASMetricData.html) - {{site.data.StructureDefinition-PASMetricData.description}}
 
-#### PAS Subsription Topic
+#### PAS Subscription Topic
 * [PAS Subscription Topic](SubscriptionTopic-PASSubscriptionTopic.html) - {{site.data.SubscriptionTopic-PASSubscriptionTopic.description}}
 
 #### Profiles
 ##### Bundle Profiles
 * [PAS Request Bundle](StructureDefinition-profile-pas-request-bundle.html) - {{site.data.StructureDefinition-profile-pas-request-bundle.description}}
 * [PAS Response Bundle](StructureDefinition-profile-pas-response-bundle.html) - {{site.data.StructureDefinition-profile-pas-response-bundle.description}}
-* [PAS Inquiry Bundle](StructureDefinition-profile-pas-inquiry-request-bundle.html) - {{site.data.StructureDefinition-profile-pas-inquiry-request-bundle.description}}
+* [PAS Inquiry Request Bundle](StructureDefinition-profile-pas-inquiry-request-bundle.html) - {{site.data.StructureDefinition-profile-pas-inquiry-request-bundle.description}}
 * [PAS Inquiry Response Bundle](StructureDefinition-profile-pas-inquiry-response-bundle.html) - {{site.data.StructureDefinition-profile-pas-inquiry-response-bundle.description}}
 
 ##### Abstract Resource Profiles
@@ -73,6 +73,7 @@ Many of the profiles are based on US Core 7.0.0 while also declaring conformance
 * [PAS Encounter](StructureDefinition-profile-encounter.html) - {{site.data.StructureDefinition-profile-encounter.description}}
 * [PAS Communication Request](StructureDefinition-profile-communicationrequest.html) - {{site.data.StructureDefinition-profile-communicationrequest.description}}
 * [PAS Subscription](StructureDefinition-profile-subscription.html) - {{site.data.StructureDefinition-profile-subscription.description}}
+* [PAS DocumentReference](StructureDefinition-profile-documentreference.html) - {{site.data.StructureDefinition-profile-documentreference.description}}
 * [PAS Task](StructureDefinition-profile-task.html) - {{site.data.StructureDefinition-profile-task.description}}
 
 ##### Data Type Profiles

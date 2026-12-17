@@ -226,7 +226,7 @@ Description: "An example of a ClaimResponse that is rejected."
 Instance: PractitionerRequestorResponseExample
 InstanceOf: PASClaimResponse
 Title: "Authorization Response with Practitioner Requestor Example"
-Description: "An example of a ClaimResponse where the requestor is a Practitioner."
+Description: "An example of a ClaimResponse where the requestor is a PractitionerRole."
 * identifier.system = "http://example.org/PATIENT_EVENT_TRACE_NUMBER"
 * identifier.value = "111099"
 * identifier.assigner.identifier.system = "http://example.org/USER_ASSIGNED"
@@ -258,7 +258,7 @@ Description: "An example of a ClaimResponse where the requestor is a Practitione
 Instance: PractitionerRequestorAdditionalContentResponseExample
 InstanceOf: PASClaimResponse
 Title: "Authorization Response with Practitioner Requestor and Additional Content Example"
-Description: "An example of a ClaimResponse where the requestor is a Practitioner."
+Description: "An example of a ClaimResponse where the requestor is a PractitionerRole and the response contains additional content (addItem)."
 * identifier.system = "http://example.org/PATIENT_EVENT_TRACE_NUMBER"
 * identifier.value = "111099"
 * identifier.assigner.identifier.system = "http://example.org/USER_ASSIGNED"
@@ -306,7 +306,7 @@ Description: "An example of a ClaimResponse where the requestor is a Practitione
 Instance: PractitionerRequestorPendingResponseExample
 InstanceOf: PASClaimResponse
 Title: "Pending Authorization Response with Practitioner Requestor Example"
-Description: "An example of a ClaimResponse where the requestor is a Practitioner and the response is pended."
+Description: "An example of a ClaimResponse where the requestor is a PractitionerRole and the response is pended."
 * identifier.system = "http://example.org/PATIENT_EVENT_TRACE_NUMBER"
 * identifier.value = "111099"
 * identifier.assigner.identifier.system = "http://example.org/USER_ASSIGNED"
@@ -752,7 +752,7 @@ Description: "An example of a Timing with patterns."
 
 Instance: SurgicalEncounterExample
 InstanceOf: PASEncounter
-Title: "Encounter Example"
+Title: "Surgical Encounter Example"
 Description: "An example of encounter details for a surgical admission request."
 * extension[patientStatus].valueCodeableConcept = https://www.nubc.org/CodeSystem/PatDischargeStatus#30 "Still a patient"
 * status = #planned
@@ -849,7 +849,7 @@ Instance: SurgicalLocationExample
 InstanceOf: PASLocation
 Title: "Submit Claim Surgical Location Example"
 Description: "A sample location."
-* name = "REFERRAL CLINIC"
+* name = "SURGICAL CLINIC"
 * address.line = "111 1ST STREET"
 * address.city = "SAN DIEGO"
 * address.state = "CA"
@@ -859,7 +859,7 @@ Description: "A sample location."
 Instance: SurgicalPractitionerExample
 InstanceOf: PASPractitioner
 Title: "Submit Claim Surgical Practitioner Example"
-Description: "A sample practitioner who is being referred to."
+Description: "A sample surgeon who will perform the requested surgical service."
 * identifier.system = "http://hl7.org/fhir/sid/us-npi"
 * identifier.value = "1234567893"
 * name.family = "WATSON"
