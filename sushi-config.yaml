@@ -22,7 +22,7 @@ contact:
     telecom:
       - system: url
         value: http://www.hl7.org/Special/committees/fm
-description: Guidelines for conveying coverage requirements to clinicians when planning treatment.
+description: Guidelines for submitting prior authorization requests and receiving prior authorization responses using FHIR, including support for conversion to and from the X12 278 and 275 transactions.
 license: CC0-1.0
 fhirVersion: 4.0.1
 dependencies:
