@@ -75,9 +75,9 @@ The following is an excerpt from the CFR providing an exception for "direct data
 > § 162.923   Requirements for covered entities. 
 >> (b) **Exception for direct data entry transactions.  A health care provider electing to use direct data entry offered by a health plan to conduct a transaction for which a standard has been adopted under this part must use the applicable data content and data condition requirements of the standard when conducting the transaction. The health care provider is not required to use the format requirements of the standard.**
 
-> § 162.103 Definitions  Defines Direct data entry as “means the direct entry of data (for example, using dumb terminals or web browsers) that is immediately transmitted into a health plan's computer.”
+> § 162.103 Definitions  Defines Direct data entry as "means the direct entry of data (for example, using dumb terminals or web browsers) that is immediately transmitted into a health plan's computer."
 
-Note: allows the use of an alternative transaction as long as it uses the “applicable” data content and data condition requirements of the standard – intended to support organizations that cannot perform the standard transaction
+Note: allows the use of an alternative transaction as long as it uses the "applicable" data content and data condition requirements of the standard - intended to support organizations that cannot perform the standard transaction
 
 ---
 
@@ -102,7 +102,7 @@ Note: clearinghouses can convert non-standard transactions to and from standard 
 
 The following is an excerpt from the CFR defining additional rules for health plans.
 > § 162.925 **Additional requirements for health plans**
->> a) General rules. (1) If an entity requests a health plan to conduct a transaction as a standard transaction, the health plan must do so.
+>> (a) General rules. (1) If an entity requests a health plan to conduct a transaction as a standard transaction, the health plan must do so.
 >>> (2) A health plan may not delay or reject a transaction, or attempt to adversely affect the other entity or the transaction, because the transaction is a standard transaction.
 >>> (3) A health plan may not reject a standard transaction on the basis that it contains data elements not needed or used by the health plan (for example, coordination of benefits information).
 >>> (4) A health plan may not offer an incentive for a health care provider to conduct a transaction covered by this part as a transaction described under the exception provided for in § 162.923(b).

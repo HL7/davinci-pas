@@ -7,7 +7,7 @@ This section discusses considerations around payers asking for additional inform
 
 1. One or more codes in the PWK01 element
 2. One or more of the approved LOINC attachment codes in the HI segment
-3. A single 102089-0 LOINC code in the HI segment to request information via a payer’s specific questionnaire.
+3. A single 102089-0 LOINC code in the HI segment to request information via a payer's specific questionnaire.
 
 
 §ainfo-3^payer^exchange:When a single LOINC code is used, the TRN at the X12 278 header or line level associated with the 102089-0 LOINC code **SHALL** be the DTR context ID used to retrieve the appropriate questionnaire.§
@@ -49,18 +49,18 @@ Here is a high-level diagram that shows how the $submit-attachment call is used:
 
 §ainfo-4^client^exchange:The [PAS task profile](StructureDefinition-profile-task.html) **SHALL** be used to convey PAS X12 278 Response information to CDex.§ 
 
-§ainfo-5^client^exchange:All of the additional information request codes **SHOULD** be used as input to a CDex task.§ The CDex task will include all of the information required to enable CDex to assemble the required documentation and send it to the payer’s operation endpoint for attachments. §ainfo-6^client^exchange:When the LOINC code 102089-0 is present, the associated TRNs **SHALL** also be exchanged as Task.input.§ §ainfo-7^client^exchange:A separate task **SHALL** be created for each of the above attachment request types (PWK01, LOINC, questionnaire).§ 
+§ainfo-5^client^exchange:All of the additional information request codes **SHOULD** be used as input to a CDex task.§ The CDex task will include all of the information required to enable CDex to assemble the required documentation and send it to the payer's operation endpoint for attachments. §ainfo-6^client^exchange:When the LOINC code 102089-0 is present, the associated TRNs **SHALL** also be exchanged as Task.input.§ §ainfo-7^client^exchange:A separate task **SHALL** be created for each of the above attachment request types (PWK01, LOINC, questionnaire).§ 
 
 Although CDex defines a set of operations, it can be implemented in a separate module. The Task is used to represent the information that is needed to make the CDex calls.  If the CDex calls are not in a separate module, then the Task may just be conceptual and not actually created.  In PAS, the Task is created by the Provider but the remaining CDex workflow remains the same. 
 
-PAS uses the Task based profile to request additional documentation (“attachments”) for prior authorizations. It constrains the Task resource to minimal necessary data elements needed to request specific attachments and provides the information necessary to respond via the $submit-attachment operation. This response is compatible with existing 278 response transactions to allow reassociation of the requested documents (using LOINC codes and/or PWK01 codes) and/or questionnaireResponse(s).  The following Task profile supports all of the elements necessary to exchange a request for additional documentation between the PAS 278 response and CDex.  For guidance when the provider is not able to complete the Task, refer to the [When The Task Cannot Be Completed CDex section ]({{site.data.fhir.ver.cdex}}/task-based-approach.html#when-the-task-cannot-be-completed).
+PAS uses the Task based profile to request additional documentation ("attachments") for prior authorizations. It constrains the Task resource to minimal necessary data elements needed to request specific attachments and provides the information necessary to respond via the $submit-attachment operation. This response is compatible with existing 278 response transactions to allow reassociation of the requested documents (using LOINC codes and/or PWK01 codes) and/or questionnaireResponse(s).  The following Task profile supports all of the elements necessary to exchange a request for additional documentation between the PAS 278 response and CDex.  For guidance when the provider is not able to complete the Task, refer to the [When The Task Cannot Be Completed CDex section ]({{site.data.fhir.ver.cdex}}/task-based-approach.html#when-the-task-cannot-be-completed).
 Note: since task.code is cardinality 0..1, a Task will need to be created for each of the values (if required).  One for code(s) and another for questionnaire(s).
 
-A Task.code of either “attachment-request-code” or “attachment-request-questionnaire” is communicating that the Payer is requesting attachments for a prior authorization using a code or data request questionnaire:
+A Task.code of either "attachment-request-code" or "attachment-request-questionnaire" is communicating that the Payer is requesting attachments for a prior authorization using a code or data request questionnaire:
 
-* If the code is “attachment-request-code”, the provider system returns attachment(s) identified by the LOINC attachment code(s) or the PWK01 code(s) in the “attachments-needed” input parameter.
-* If the code is “attachment-request-questionnaire”, the provider system uses Documentation Templates and Rules (DTR) to complete the Questionnaire referenced in the "questionnaires-needed" input parameter.
-* When either code is present, the provider system uses the $submit-attachment operation to return the information to the endpoint provided in “payer-url” input parameter.
+* If the code is "attachment-request-code", the provider system returns attachment(s) identified by the LOINC attachment code(s) or the PWK01 code(s) in the "attachments-needed" input parameter.
+* If the code is "attachment-request-questionnaire", the provider system uses Documentation Templates and Rules (DTR) to complete the Questionnaire referenced in the "questionnaires-needed" input parameter.
+* When either code is present, the provider system uses the $submit-attachment operation to return the information to the endpoint provided in "payer-url" input parameter.
 
 * The Task.requester.identifier and Task.owner.reference represents the Payer ID
 * The Task.for references the Patient information.

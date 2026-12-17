@@ -45,7 +45,7 @@ This version includes changes that arose while updating the guide based on ticke
 
 ##### Breaking Changes
 * [FHIR-48438](https://jira.hl7.org/browse/FHIR-48438) - Added DocumentReference extension *(correction)* [link](StructureDefinition-profile-documentreference.html)
-* [FHIR-55394](https://jira.hl7.org/browse/FHIR-55394) - Added clarification to ClaimOperation about input and output parameters *Correction* [link](OperationDefinition-Claim-inquiry.html)
+* [FHIR-55394](https://jira.hl7.org/browse/FHIR-55394) - Added clarification to ClaimOperation about input and output parameters *(correction)* [link](OperationDefinition-Claim-inquiry.html)
 
 ##### Substantive Changes
 * [FHIR-48843](https://jira.hl7.org/browse/FHIR-48843) - Update Member ID mapping and give guidance on Individual identifiers for patients *(correction)* [link](StructureDefinition-profile-beneficiary.html)
@@ -75,28 +75,28 @@ This version includes changes that arose while updating the guide based on ticke
 * [FHIR-53049](https://jira.hl7.org/browse/FHIR-53049) - Added new clarification to section 6.1 *(clarification)* [link](conformance.html#FHIR-53049)
 * [FHIR-53997](https://jira.hl7.org/browse/FHIR-53997) - Added new clarification to section 7.2.7.1 *(clarification)* [link](specification.html#FHIR-53997)
 * [FHIR-54423](https://jira.hl7.org/browse/FHIR-54423) - Added CDex as a base spec and dependency in sushi-config file *(clarification)* 
-* [FHIR-55402](https://jira.hl7.org/browse/FHIR-55402) - Clarified Claim.status and Claim.type *Clarification* [link](StructureDefinition-profile-claim.html)
-* [FHIR-55616](https://jira.hl7.org/browse/FHIR-55616) - Update statment on Claim.identifier for inquiries *(clarification)*[link](specification.html#FHIR-55616)
-* [FHIR-55621](https://jira.hl7.org/browse/FHIR-55621) - Add disclaimer on examples re: X12 situational rules *(clarification)*[link](fhirArtifacts.html#FHIR-55621)
+* [FHIR-55402](https://jira.hl7.org/browse/FHIR-55402) - Clarified Claim.status and Claim.type *(clarification)* [link](StructureDefinition-profile-claim.html)
+* [FHIR-55616](https://jira.hl7.org/browse/FHIR-55616) - Update statment on Claim.identifier for inquiries *(clarification)* [link](specification.html#FHIR-55616)
+* [FHIR-55621](https://jira.hl7.org/browse/FHIR-55621) - Add disclaimer on examples re: X12 situational rules *(clarification)* [link](fhirArtifacts.html#FHIR-55621)
 * [FHIR-55643](https://jira.hl7.org/browse/FHIR-55643) - Add conformance statements about zipcodes in address *(clarification)*
 * [FHIR-55667](https://jira.hl7.org/browse/FHIR-55667) - Clarify that all applicable US Core profiles are required to be supported*(clarification)*
 * [FHIR-55670](https://jira.hl7.org/browse/FHIR-55670) - Clarify unique resource requirements in Bundles *(clarification)*
 * [FHIR-55672](https://jira.hl7.org/browse/FHIR-55672) - Clarify Claim reference requirements in ClaimResponse *(clarification)*
 * [FHIR-55674](https://jira.hl7.org/browse/FHIR-55674) - Clarify which referenced resources are in the Response Bundle *(clarification)*
-* [FHIR-55677](https://jira.hl7.org/browse/FHIR-55677) - Added links to additional information on interpreting responses *(clarification)*[link](specification.html#FHIR-55677)
-* [FHIR-55679](https://jira.hl7.org/browse/FHIR-55679) - Clarified number of OperationOutcome instances returned in response *(clarification)*[link](specification.html#FHIR-55679)
+* [FHIR-55677](https://jira.hl7.org/browse/FHIR-55677) - Added links to additional information on interpreting responses *(clarification)* [link](specification.html#FHIR-55677)
+* [FHIR-55679](https://jira.hl7.org/browse/FHIR-55679) - Clarified number of OperationOutcome instances returned in response *(clarification)* [link](specification.html#FHIR-55679)
 * [FHIR-55686](https://jira.hl7.org/browse/FHIR-55686) - Update the Returning Authorized items that are a different section *(clarification)* 
 * [FHIR-55712](https://jira.hl7.org/browse/FHIR-55712), [FHIR-55737](https://jira.hl7.org/browse/FHIR-55737) - Updated information about server support of rest-hook channels *(correction)* [link](specification.html#FHIR-49086)
-* [FHIR-55718](https://jira.hl7.org/browse/FHIR-55718) - Update the Subscriptions section to be clearer *(clarification)*[link](specification.html#FHIR-55718)
+* [FHIR-55718](https://jira.hl7.org/browse/FHIR-55718) - Update the Subscriptions section to be clearer *(clarification)* [link](specification.html#FHIR-55718)
 * [FHIR-55722](https://jira.hl7.org/browse/FHIR-55722) - Added links to the subscription section of Specification to the Subscription profile and topic pages *(clarification)* [profile](StructureDefinition-profile-subscription.html) [topic](SubscriptionTopic-PASSubscriptionTopic.html)
 * [FHIR-55730](https://jira.hl7.org/browse/FHIR-55730) - Updated Updating Authorization Requests section in Specification page *(correction)* [link](specification.html#FHIR-55730)
 * [FHIR-55734](https://jira.hl7.org/browse/FHIR-55734) - Added pointer to relevent section in specification page to Claim Update profile *(correction)* [link](StructureDefinition-profile-claim-update.html)
 * [FHIR-55735](https://jira.hl7.org/browse/FHIR-55735) - Fixed conformance statement rendering issues *(clarification)*
 * [FHIR-55736](https://jira.hl7.org/browse/FHIR-55736) - Added pointers to relevant sections in specification page to Claim Submit and Inquiry pages *(correction)* [Submit](OperationDefinition-Claim-submit.html) [Inquiry](OperationDefinition-Claim-inquiry.html)
-* [FHIR-55909](https://jira.hl7.org/browse/FHIR-55909) - Added conformance statement about when payers can request additional information *(clarification)*[link](additionalinfo.html#FHIR-55909)
+* [FHIR-55909](https://jira.hl7.org/browse/FHIR-55909) - Added conformance statement about when payers can request additional information *(clarification)* [link](additionalinfo.html#FHIR-55909)
 
 ##### Technical Corrections
-* [FHIR-55719](https://jira.hl7.org/browse/FHIR-55719),[FHIR-55720](https://jira.hl7.org/browse/FHIR-55720) - Have PAS Subscription depend on backport Topic Subscription profile *(enhancement)*[link](StructureDefinition-profile-subscription.html)
+* [FHIR-55719](https://jira.hl7.org/browse/FHIR-55719), [FHIR-55720](https://jira.hl7.org/browse/FHIR-55720) - Have PAS Subscription depend on backport Topic Subscription profile *(enhancement)* [link](StructureDefinition-profile-subscription.html)
 * [FHIR-51976](https://jira.hl7.org/browse/FHIR-51976) - Fixed typo in figure 3.1 *(correction)* [link](additionalinfo.html)
 * [FHIR-52744](https://jira.hl7.org/browse/FHIR-52744) - Credits updated *(correction)* [link](credits.html#FHIR-52744)
 * [FHIR-52779](https://jira.hl7.org/browse/FHIR-52779) - Now references HTI-4 *(correction)* [link](epaWorkflow.html#FHIR-52779)
@@ -278,7 +278,7 @@ This version updates the guide to be compliant with US Core v3.1.0, v6.0.1, and 
 * [FHIR-46175](https://jira.hl7.org/browse/FHIR-46175) - PAS Claim Update Missing MS Flags
 * [FHIR-46119](https://jira.hl7.org/browse/FHIR-46119) - Place of Service should be required
 * [FHIR-46116](https://jira.hl7.org/browse/FHIR-46116) - Why is item.productOrService (procedureCode) always required on the inquiry request
-* [FHIR-46070](https://jira.hl7.org/browse/FHIR-46070) - Discrepancy on x12 spec vs Fhir spec, at 2000E ‚Äî PATIENT EVENT LEVEL in x12
+* [FHIR-46070](https://jira.hl7.org/browse/FHIR-46070) - Discrepancy on x12 spec vs Fhir spec, at 2000E - PATIENT EVENT LEVEL in x12
 * [FHIR-45742](https://jira.hl7.org/browse/FHIR-45742) - Update Valueset definition for LOINC Attachment Codes
 * [FHIR-45393](https://jira.hl7.org/browse/FHIR-45393) - Inquire vs Inquiry
 * [FHIR-45391](https://jira.hl7.org/browse/FHIR-45391) - Overuse of 'submit' in PAS operation definitions

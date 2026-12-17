@@ -13,7 +13,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 	AdministrationReferenceNumber named administrationReferenceNumber 0..1 MS
 * extension[levelOfServiceType] ^short = "A code specifying the level of service being requested (UM06)"
 * extension[conditionCode] ^short = "Used to indicate condition codes for various requests for service."
-* extension[homeHealthCareInformation] ^short = "Used to provide required information about home health care services. (CR6)"
+* extension[homeHealthCareInformation] ^short = "Used to provide required information about home health care services (CR6)"
 * identifier MS
 * identifier only PASIdentifier
 * identifier ^short = "Business identifier for claim"
@@ -95,7 +95,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 	ServiceItemRequestType named requestType 0..1 MS and
 	CertificationType named certificationType 0..1 MS and
 	ProductOrServiceCodeEnd named productOrServiceCodeEnd 0..1 MS
-* item.extension[itemTraceNumber] ^short = "Uniquely identifies this claim item. (2000F-TRN)"
+* item.extension[itemTraceNumber] ^short = "Uniquely identifies this claim item (2000F-TRN)"
 * item.extension[authorizationNumber] ^short = "A string assigned by the UMO to an authorized review outcome associated with this service item."
 * item.extension[administrationReferenceNumber] ^short = "A string assigned by the UMO to the original disallowed review outcome associated with this service item."
 * item.extension[requestType] ^short = "A code that identifies the type of service being requested."
@@ -171,7 +171,7 @@ Profile: PASClaim
 Parent: PASClaimBase
 Id: profile-claim
 Title: "PAS Claim"
-Description: "PAS constraints on Claim resource mandating support for elements relevant to the prior authorization request"
+Description: "PAS constraints on Claim resource mandating support for elements relevant to the prior authorization request."
 * insert CommonClaimElements
 * related 0..0
 
@@ -198,9 +198,9 @@ RuleSet: CommonClaimElements
 * item.extension[nursingHomeResidentialStatus].valueCodeableConcept from https://valueset.x12.org/x217/005010/request/2000F/SV2/1/09/00/1345 (required)
 * item.extension[nursingHomeResidentialStatus].valueCodeableConcept  ^binding.description = "Codes specifying the status of a nursing home resident at the time of service. These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * item.extension[epsdtIndicator] ^short = "An indicator of whether Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) services for children is involved."
-* item.extension[nursingHomeResidentialStatus] ^short = "A code specifying the status of a nursing home resident at the time of service. (SV209)"
-* item.extension[nursingHomeLevelOfCare] ^short = "A code specifying the level of care provided by a nursing home facility. (SV120, SV210)"
-* item.extension[revenueUnitRateLimit] ^short = "The limit on the rate per unit of revenue for hospital accommodation. (SV206)"
+* item.extension[nursingHomeResidentialStatus] ^short = "A code specifying the status of a nursing home resident at the time of service (SV209)"
+* item.extension[nursingHomeLevelOfCare] ^short = "A code specifying the level of care provided by a nursing home facility (SV120, SV210)"
+* item.extension[revenueUnitRateLimit] ^short = "The limit on the rate per unit of revenue for hospital accommodation (SV206)"
 * item.extension[requestedService] ^short = "The details of the service being requested."
 * item.category 1..1 MS
 * item.category ^short = "Since PAS requests only have item-level information, a category is required for conformance with the X12 278 request."
@@ -267,7 +267,7 @@ Description: "Information about the document being included such as the type, tr
 
 
 Invariant: ImmediateLevelOfCare
-Description: "If Certification Type is an immediate appeal, then Level of Service Code must be present"
+Description: "If Certification Type is an immediate appeal, then Level of Service Code must be present."
 Expression: "extension.where(url='http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-certificationType' and value.code='1').exists() implies extension.where(url='http://hl7.org/fhir/us/davinci-pas/StructureDefinition/extension-levelOfServiceCode').exists()"
 Severity: #error
 

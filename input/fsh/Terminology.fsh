@@ -3,7 +3,7 @@ IG-specific terminology
 */
 ValueSet: MetricDataSource
 Title: "Metric Data Source"
-Description: "A list of codes indicating the perspective from which metric data was captured"
+Description: "A list of codes indicating the perspective from which metric data was captured."
 * ^status = #active
 * ^experimental = false
 * PASTempCodes#payer-src
@@ -100,7 +100,7 @@ Description: "Types of channels through which a communication request can be mad
 ValueSet: PASConformanceStatementCategories
 Id: cs-categories
 Title: "PAS Conformance Statement Categories"
-Description: "Categories for conformance statements found in the PAS IG"
+Description: "Categories for conformance statements found in the PAS IG."
 * ^status = #active
 * ^experimental = false
 * include codes from system PASTempCodes where concept descendent-of #_reqcat
