@@ -3,6 +3,11 @@
 ### Version = 2.2.2
 Here is a list of JIRA issues that were applied in this technical correction:
 
+* [FHIR-56319](https://jira.hl7.org/browse/FHIR-56319) - Corrected the swapped operation descriptions *(correction)* [link](fhirArtifacts.html)
+* [FHIR-57492](https://jira.hl7.org/browse/FHIR-57492) - Made the punctuation of "e.g.," and "i.e.," consistent *(correction)*
+* [FHIR-57493](https://jira.hl7.org/browse/FHIR-57493) - Corrected the capitalization of conformance language *(correction)* [link](specification.html)
+* [FHIR-58926](https://jira.hl7.org/browse/FHIR-58926) - Corrected the wording of the requirement on returning what was authorized *(correction)* [link](specification.html)
+* [FHIR-59255](https://jira.hl7.org/browse/FHIR-59255) - Corrected the name of the orgIdentifier subscription filter in the narrative and its description in the Subscription Topic *(correction)* [link](specification.html)
 * [FHIR-59821](https://jira.hl7.org/browse/FHIR-59821) - Corrected the OID on the PWK01 Attachment Report Type Code value set and removed an incorrect LOINC identifier *(correction)* [link](ValueSet-pas-pwk01-attachment-report-type-code.html)
 * [FHIR-60293](https://jira.hl7.org/browse/FHIR-60293) - Updated configuration and artifact metadata, including dependencies and artifact statuses *(correction)*
 * [FHIR-60299](https://jira.hl7.org/browse/FHIR-60299) - Replaced retired or invalid HCPCS Level II codes in Claim examples *(correction)* [Homecare](Claim-HomecareAuthorizationExample.html) [Homecare Update](Claim-HomecareAuthorizationUpdateExample.html)
