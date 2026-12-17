@@ -38,7 +38,7 @@
     }],
     "key" : "ainfo-1",
     "conformance" : ["SHOULD"],
-    "requirement" : "Payers **SHOULD** attempt to use the initial DTR invocation to gather all relevant information relevant to the prior authorization request and only use the \"additional information\" approach when human review or other circumstances not known at the time of the initial DTR call require additional information to be collected."
+    "requirement" : "Payers **SHOULD** attempt to use the initial DTR invocation to gather all information relevant to the prior authorization request and only use the \"additional information\" approach when human review or other circumstances not known at the time of the initial DTR call require additional information to be collected."
   },
   {
     "extension" : [{
@@ -133,7 +133,7 @@
     }],
     "key" : "ainfo-6",
     "conformance" : ["SHALL"],
-    "requirement" : "When the LOINC code 102089-0 is present, the associated TRNs **SHALL** also be exchange as Task.input."
+    "requirement" : "When the LOINC code 102089-0 is present, the associated TRNs **SHALL** also be exchanged as Task.input."
   },
   {
     "extension" : [{
@@ -200,7 +200,7 @@
       "valueId" : "payer"
     }],
     "key" : "conf-5",
-    "requirement" : "They **SHALL NOT** generate an error or cause the application to fail due the presence of any data element marked as Must Support."
+    "requirement" : "They **SHALL NOT** generate an error or cause the application to fail due to the presence of any data element marked as Must Support."
   },
   {
     "extension" : [{
@@ -609,7 +609,7 @@
     }],
     "key" : "prof-9",
     "conformance" : ["SHALL"],
-    "requirement" : "Each `Claim.item` and `Claim.supportingInfo` entry that has been changed as a part of this most recent update, including removal, **SHALL** be flagged using the changed extension with a value of `changed`."
+    "requirement" : "Each `Claim.item` and `Claim.supportingInfo` entry that has been changed as a part of this most recent update, including removal, **SHALL** be flagged using the infoChanged extension with a value of `changed`."
   },
   {
     "extension" : [{
@@ -628,7 +628,7 @@
     }],
     "key" : "prof-10",
     "conformance" : ["SHALL"],
-    "requirement" : "Each `Claim.item` and `Claim.supportingInfo` entry that has been added as a part of this most recent update, **SHALL** be flagged using the changed extension with a value of `added`."
+    "requirement" : "Each `Claim.item` and `Claim.supportingInfo` entry that has been added as a part of this most recent update, **SHALL** be flagged using the infoChanged extension with a value of `added`."
   },
   {
     "extension" : [{
@@ -934,7 +934,7 @@
     }],
     "key" : "spec-28",
     "conformance" : ["SHALL"],
-    "requirement" : "If the X12 275 is used for this purpose, the 275 BDS01 Filter ID Code element **SHALL** be set to \"B64\" and the CAT02 Attachment Information Format Code element **SHALL** be sent to \"HL\"."
+    "requirement" : "If the X12 275 is used for this purpose, the 275 BDS01 Filter ID Code element **SHALL** be set to \"B64\" and the CAT02 Attachment Information Format Code element **SHALL** be set to \"HL\"."
   },
   {
     "extension" : [{
@@ -1091,7 +1091,7 @@
     }],
     "key" : "spec-45",
     "conformance" : ["SHOULD"],
-    "requirement" : "The referenced Claim instance **SHOULD** be returned if there is information in the Response that needs to be present can not be returned in the Claim Response instance."
+    "requirement" : "The referenced Claim instance **SHOULD** be returned if there is information in the Response that needs to be present but cannot be returned in the Claim Response instance."
   },
   {
     "extension" : [{
@@ -1100,7 +1100,7 @@
     }],
     "key" : "spec-46",
     "conformance" : ["SHALL"],
-    "requirement" : "the returned ClaimResponse **SHALL** include the current results for all submitted items, including any items changed or canceled since the original authoriation request."
+    "requirement" : "the returned ClaimResponse **SHALL** include the current results for all submitted items, including any items changed or canceled since the original authorization request."
   },
   {
     "extension" : [{
@@ -1326,7 +1326,7 @@
     }],
     "key" : "spec-69",
     "conformance" : ["SHALL"],
-    "requirement" : "Cancelled entries: item and supportingInfo entries that have been removed from the request **SHALL** include the infoCancelled modifier extension with a valueBoolean of `true` in the Claim.item.modifierExtension or Claim.supportingInfo.modifierExtension element."
+    "requirement" : "Canceled entries: item and supportingInfo entries that have been removed from the request **SHALL** include the infoCancelledFlag modifier extension with a valueBoolean of `true` in the Claim.item.modifierExtension or Claim.supportingInfo.modifierExtension element."
   },
   {
     "extension" : [{
@@ -1352,7 +1352,7 @@
     }],
     "key" : "spec-71",
     "conformance" : ["SHALL"],
-    "requirement" : "Entries added, modified, or cancelled compared to the immediately prior version of the Claim referenced in the Claim.related.claim element **SHALL** contain a [infoChanged extension](StructureDefinition-extension-infoChanged.html) within the Claim.item or the Claim.supportingInfo element."
+    "requirement" : "Entries added, modified, or canceled compared to the immediately prior version of the Claim referenced in the Claim.related.claim element **SHALL** contain an [infoChanged extension](StructureDefinition-extension-infoChanged.html) within the Claim.item or the Claim.supportingInfo element."
   },
   {
     "extension" : [{
