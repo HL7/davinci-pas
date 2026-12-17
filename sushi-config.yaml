@@ -197,7 +197,7 @@ pages:
 menu:
   IG Home: index.html
   Background:
-    Reading This IG: background.html
+    Reading this IG: background.html
     Use Cases: usecases.html
     Project and Participants: credits.html
     ePA Coordinator: epaWorkflow.html
