@@ -3,6 +3,10 @@
 ### Version = 2.2.2
 Here is a list of JIRA issues that were applied in this technical correction:
 
+* [FHIR-59821](https://jira.hl7.org/browse/FHIR-59821) - Corrected the OID on the PWK01 Attachment Report Type Code value set and removed an incorrect LOINC identifier *(correction)* [link](ValueSet-pas-pwk01-attachment-report-type-code.html)
+* [FHIR-60293](https://jira.hl7.org/browse/FHIR-60293) - Updated configuration and artifact metadata, including dependencies and artifact statuses *(correction)*
+* [FHIR-60299](https://jira.hl7.org/browse/FHIR-60299) - Replaced retired or invalid HCPCS Level II codes in Claim examples *(correction)* [Homecare](Claim-HomecareAuthorizationExample.html) [Homecare Update](Claim-HomecareAuthorizationUpdateExample.html)
+* [FHIR-60325](https://jira.hl7.org/browse/FHIR-60325) - Corrected the code system for CPT codes in Claim examples *(correction)* [Medical Services](Claim-MedicalServicesAuthorizationExample.html) [Surgical](Claim-SurgicalAuthorizationRequestExample.html)
 
 ### Version = 2.2.1
 Minor technical correction that only changed formatting
