@@ -18,8 +18,8 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
+<artifact id="ValueSet/AHANUBCRevenueCodes" key="ValueSet-AHANUBCRevenueCodes" name="AHA NUBC Revenue"/>
 <artifact deprecated="true" id="CodeSystem/AHANUBCRevenueCodes" key="CodeSystem-AHANUBCRevenueCodes" name="AHA NUBC Revenue Code System"/>
-<artifact id="ValueSet/AHANUBCRevenueCodes" key="ValueSet-AHANUBCRevenueCodes" name="AHA NUBC Revenue Value Set"/>
 <artifact id="Task/AdditionalInformationTaskExample" key="Task-AdditionalInformationTaskExample" name="Additional Information Task Example"/>
 <artifact id="StructureDefinition/extension-administrationReferenceNumber" key="StructureDefinition-extension-administrationReferenceNumber" name="Administration Reference Number"/>
 <artifact id="StructureDefinition/extension-admissionDates" key="StructureDefinition-extension-admissionDates" name="Admission Dates"/>
@@ -50,7 +50,6 @@
 <artifact id="StructureDefinition/extension-documentInformation" key="StructureDefinition-extension-documentInformation" name="Document Information"/>
 <artifact id="CapabilityStatement/EHRCapabilities" key="CapabilityStatement-EHRCapabilities" name="EHR PAS Capabilities"/>
 <artifact id="StructureDefinition/extension-epsdtIndicator" key="StructureDefinition-extension-epsdtIndicator" name="EPSDT Indicator"/>
-<artifact id="Encounter/SurgicalEncounterExample" key="Encounter-EncounterExample" name="Encounter Example"/>
 <artifact id="StructureDefinition/extension-errorElement" key="StructureDefinition-extension-errorElement" name="Error Element"/>
 <artifact id="StructureDefinition/extension-errorFollowupAction" key="StructureDefinition-extension-errorFollowupAction" name="Error Follow-up Action"/>
 <artifact id="StructureDefinition/extension-errorPath" key="StructureDefinition-extension-errorPath" name="Error Path"/>
@@ -98,7 +97,7 @@
 <artifact id="StructureDefinition/profile-claimresponse-base" key="StructureDefinition-profile-claimresponse-base" name="PAS Claim Response Base"/>
 <artifact id="StructureDefinition/profile-claim-update" key="StructureDefinition-profile-claim-update" name="PAS Claim Update"/>
 <artifact id="ActorDefinition/client" key="ActorDefinition-client" name="PAS Client"/>
-<artifact id="ValueSet/PASCommunicationRequestMedium" key="ValueSet-PASCommunicationRequestMedium" name="PAS Communication Medium Value Set"/>
+<artifact id="ValueSet/PASCommunicationRequestMedium" key="ValueSet-PASCommunicationRequestMedium" name="PAS Communication Medium"/>
 <artifact id="StructureDefinition/profile-communicationrequest" key="StructureDefinition-profile-communicationrequest" name="PAS CommunicationRequest"/>
 <artifact id="ValueSet/cs-categories" key="ValueSet-cs-categories" name="PAS Conformance Statement Categories"/>
 <artifact id="StructureDefinition/profile-coverage" key="StructureDefinition-profile-coverage" name="PAS Coverage"/>
@@ -108,21 +107,21 @@
 <artifact id="DocumentReference/DocumentReferenceExample" key="DocumentReference-DocumentReferenceExample" name="PAS Document Reference Example"/>
 <artifact id="StructureDefinition/profile-encounter" key="StructureDefinition-profile-encounter" name="PAS Encounter"/>
 <artifact id="StructureDefinition/profile-identifier" key="StructureDefinition-profile-identifier" name="PAS Identifier"/>
+<artifact id="ValueSet/PASInformationChangeMode" key="ValueSet-PASInformationChangeMode" name="PAS Information Change Mode"/>
 <artifact deprecated="true" id="CodeSystem/PASInformationChangeMode" key="CodeSystem-PASInformationChangeMode" name="PAS Information Change Mode Code System"/>
-<artifact id="ValueSet/PASInformationChangeMode" key="ValueSet-PASInformationChangeMode" name="PAS Information Change Mode Value Set"/>
 <artifact id="Parameters/PASClaimInquiryOperationResponseExample" key="Parameters-PASClaimInquiryOperationResponseExample" name="PAS Inquiry Operation Response Example"/>
 <artifact id="StructureDefinition/profile-pas-inquiry-request-bundle" key="StructureDefinition-profile-pas-inquiry-request-bundle" name="PAS Inquiry Request Bundle"/>
 <artifact id="Bundle/PASClaimInquiryBundleExample" key="Bundle-PASClaimInquiryBundleExample" name="PAS Inquiry Request Bundle Example"/>
 <artifact id="StructureDefinition/profile-pas-inquiry-response-bundle" key="StructureDefinition-profile-pas-inquiry-response-bundle" name="PAS Inquiry Response Bundle"/>
 <artifact id="Bundle/PASClaimInquiryResponseBundleExample" key="Bundle-PASClaimInquiryResponseBundleExample" name="PAS Inquiry Response Bundle Example"/>
 <artifact id="StructureDefinition/profile-insurer" key="StructureDefinition-profile-insurer" name="PAS Insurer Organization"/>
-<artifact id="ValueSet/pas-loinc-attachment-codes" key="ValueSet-pas-loinc-attachment-codes" name="PAS LOINC Attachment Codes Value Set"/>
+<artifact id="ValueSet/pas-loinc-attachment-codes" key="ValueSet-pas-loinc-attachment-codes" name="PAS LOINC Attachment Codes"/>
 <artifact id="StructureDefinition/profile-location" key="StructureDefinition-profile-location" name="PAS Location Profile"/>
 <artifact id="StructureDefinition/profile-medicationrequest" key="StructureDefinition-profile-medicationrequest" name="PAS Medication Request"/>
 <artifact id="StructureDefinition/PASMetricData" key="StructureDefinition-PASMetricData" name="PAS Metric Data"/>
 <artifact id="StructureDefinition/profile-nutritionorder" key="StructureDefinition-profile-nutritionorder" name="PAS Nutrition Order"/>
 <artifact id="StructureDefinition/profile-organization" key="StructureDefinition-profile-organization" name="PAS Organization Base Profile"/>
-<artifact id="ValueSet/pas-pwk01-attachment-report-type-code" key="ValueSet-pas-pwk01-attachment-report-type-code" name="PAS PWK01 Attachment Report Type Code Value Set"/>
+<artifact id="ValueSet/pas-pwk01-attachment-report-type-code" key="ValueSet-pas-pwk01-attachment-report-type-code" name="PAS PWK01 Attachment Report Type Code"/>
 <artifact id="ActorDefinition/payer" key="ActorDefinition-payer" name="PAS Payer"/>
 <artifact id="StructureDefinition/profile-practitioner" key="StructureDefinition-profile-practitioner" name="PAS Practitioner"/>
 <artifact id="StructureDefinition/profile-practitionerrole" key="StructureDefinition-profile-practitionerrole" name="PAS PractitionerRole"/>
@@ -137,8 +136,8 @@
 <artifact id="Bundle/PASSubscriptionNotification" key="Bundle-PASSubscriptionNotification" name="PAS Subscription Notification example"/>
 <artifact id="SubscriptionTopic/PASSubscriptionTopic" key="SubscriptionTopic-PASSubscriptionTopic" name="PAS Subscription Topic"/>
 <artifact id="Subscription/PASSubscriptionExample" key="Subscription-PASSubscription" name="PAS Subscription example for a specific provider"/>
+<artifact id="ValueSet/PASSupportingInfoType" key="ValueSet-PASSupportingInfoType" name="PAS Supporting Info Type"/>
 <artifact deprecated="true" id="CodeSystem/PASSupportingInfoType" key="CodeSystem-PASSupportingInfoType" name="PAS Supporting Info Type Code System"/>
-<artifact id="ValueSet/PASSupportingInfoType" key="ValueSet-PASSupportingInfoType" name="PAS Supporting Info Type Value Set"/>
 <artifact id="StructureDefinition/profile-task" key="StructureDefinition-profile-task" name="PAS Task"/>
 <artifact id="ValueSet/PASTaskCodes" key="ValueSet-PASTaskCodes" name="PAS Task Codes"/>
 <artifact id="CodeSystem/PASTempCodes" key="CodeSystem-PASTempCodes" name="PAS Temporary Codes"/>
@@ -175,20 +174,21 @@
 <artifact id="PractitionerRole/SurgicalPractitionerRoleExample" key="PractitionerRole-SurgicalPractitionerRoleExample" name="Submit Claim Surgical Practitioner Role Example"/>
 <artifact id="OperationDefinition/Claim-submit" key="OperationDefinition-Claim-submit" name="Submit a Prior Authorization Request for adjudication"/>
 <artifact id="Bundle/SurgicalRequestBundleExample" key="Bundle-SurgicalRequestBundleExample" name="Surgical Admission Request Bundle Example"/>
+<artifact id="Encounter/SurgicalEncounterExample" key="Encounter-EncounterExample" name="Surgical Encounter Example"/>
 <artifact id="Claim/SurgicalAuthorizationRequestExample" key="Claim-SurgicalAuthorizationRequestExample" name="Surgical Request Authorization Example"/>
 <artifact id="StructureDefinition/extension-TransmissionIdentifiers" key="StructureDefinition-extension-TransmissionIdentifiers" name="Transmission Identifiers"/>
 <artifact id="ValueSet/X12278ConditionCategory" key="ValueSet-X12278ConditionCategory" name="X12 278 CRC Condition Category"/>
 <artifact id="ValueSet/X12278ConditionCode" key="ValueSet-X12278ConditionCode" name="X12 278 CRC Condition Code"/>
-<artifact id="ValueSet/X12278DiagnosisCodes" key="ValueSet-X12278DiagnosisCodes" name="X12 278 Diagnosis Code Value Set"/>
+<artifact id="ValueSet/X12278DiagnosisCodes" key="ValueSet-X12278DiagnosisCodes" name="X12 278 Diagnosis Code"/>
 <artifact id="ValueSet/X12278DiagnosisInformationType" key="ValueSet-X12278DiagnosisInformationType" name="X12 278 Diagnosis Information Type"/>
-<artifact id="ValueSet/X12278DiagnosisType" key="ValueSet-X12278DiagnosisType" name="X12 278 Diagnosis Type Value Set"/>
+<artifact id="ValueSet/X12278DiagnosisType" key="ValueSet-X12278DiagnosisType" name="X12 278 Diagnosis Type"/>
+<artifact id="ValueSet/X12278FollowUpActionCodes" key="ValueSet-X12278FollowUpActionCodes" name="X12 278 Follow Up Action"/>
 <artifact deprecated="true" id="CodeSystem/X12278FollowUpActionCodes" key="CodeSystem-X12278FollowUpActionCodes" name="X12 278 Follow Up Action Code System"/>
-<artifact id="ValueSet/X12278FollowUpActionCodes" key="ValueSet-X12278FollowUpActionCodes" name="X12 278 Follow Up Action Value Set"/>
-<artifact id="ValueSet/X12278LocationType" key="ValueSet-X12278LocationType" name="X12 278 Health Care Service Location Type Value Set"/>
+<artifact id="ValueSet/X12278LocationType" key="ValueSet-X12278LocationType" name="X12 278 Health Care Service Location Type"/>
 <artifact id="ValueSet/X12278NutritionEnteralFormulaType" key="ValueSet-X12278NutritionEnteralFormulaType" name="X12 278 Nutrition Enteral Formula Type"/>
 <artifact id="ValueSet/X12278NutritionOralDietType" key="ValueSet-X12278NutritionOralDietType" name="X12 278 Nutrition Oral Diet Type"/>
+<artifact id="ValueSet/X12278RejectReasonCodes" key="ValueSet-X12278RejectReasonCodes" name="X12 278 Reject Reason"/>
 <artifact deprecated="true" id="CodeSystem/X12278RejectReasonCodes" key="CodeSystem-X12278RejectReasonCodes" name="X12 278 Reject Reason Code System"/>
-<artifact id="ValueSet/X12278RejectReasonCodes" key="ValueSet-X12278RejectReasonCodes" name="X12 278 Reject Reason Value Set"/>
 <artifact id="ValueSet/X12278RequestedServiceModifierType" key="ValueSet-X12278RequestedServiceModifierType" name="X12 278 Requested Service Modifier Type"/>
 <artifact id="ValueSet/X12278RequestedServiceType" key="ValueSet-X12278RequestedServiceType" name="X12 278 Requested Service Type"/>
 <artifact id="ValueSet/X12278ReviewDecisionReasonCode" key="ValueSet-X12278ReviewDecisionReasonCode" name="X12 278 Review Decision Reason Codes"/>
