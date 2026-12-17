@@ -3,7 +3,7 @@ Parent: CommunicationRequest
 Id: profile-communicationrequest
 Title: "PAS CommunicationRequest"
 Description: """PAS constraints on CommunicationRequest resource mandating support for elements relevant to the prior authorization response.
-For DTR submit-attachment use, the identifer will always be present since the medium will not be VOICE and thus the identifiers can be used as the tracking control number. """
+For CDex $submit-attachment use, the identifier will always be present since the medium will not be VOICE and thus the identifiers can be used as the tracking control number. """
 * obeys IdentifierUnlessVO
 * extension contains ServiceLineNumber named serviceLineNumber 0..1 MS
 * identifier 0..1 MS
