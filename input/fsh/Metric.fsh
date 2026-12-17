@@ -6,15 +6,15 @@ Description: "A logical model describing the information that ought to be captur
 * ^experimental = false
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm].valueInteger = 1
 * ^extension[http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status].valueCode = #informative
-* source            1..1 code            "provider | intermediary | payer"            "A code to indicate which type of system collected the metric data."
+* source            1..1 code            "provider-src | intermediary-src | payer-src"            "A code to indicate which type of system collected the metric data."
 * source    from MetricDataSource      (required)
-* providerId        1..1 Identifier      "User invoking hook"                  "The NPI number of the user who initiated the PAS request."
+* providerId        1..1 Identifier      "User initiating the PAS request"                  "The NPI number of the user who initiated the PAS request."
 * providerId.system = "http://hl7.org/fhir/sid/us-npi"
 * providerId.value  1..1
 * groupId           1..1 Identifier      "Healthcare org of user"              "The NPI of the hospital/clinic/other organization that initiated the PAS request."
 * groupId.system    = "http://hl7.org/fhir/sid/us-npi"
 * groupId.value     1..1
-* payerId           1..1 Identifier      "Payer receiving hook"                "The identifier of the payer organization to whom the PAS call was made."
+* payerId           1..1 Identifier      "Payer receiving the PAS request"                "The identifier of the payer organization to whom the PAS call was made."
 * payerId.system    1..1
 * payerId.value     1..1
 * exchange         1..* BackboneElement "Prior Authorization Exchanges" "Exchanges between providers, intermediares, and payers to support prior authorization."
@@ -31,7 +31,7 @@ Description: "A logical model describing the information that ought to be captur
   * details         from OperationOutcomeCodes (example)
 * aaaCodes 0..* BackboneElement "AAA codes returned" "Any AAA codes returned during the exchange."
   * loopID 1..1 code "see X12 loop IDs" "X12 loop ID."
-  * aaaCode 1..1 code "approved | modified | denied" "AAA code returned with response."
+  * aaaCode 1..1 code "X12 AAA reject reason code" "AAA reject reason code returned in the response."
 * itemDetail        0..* BackboneElement "Service level item detail" "Service level detail.  One interation of the backbone for each service item in the PA exchange."
   * trn 0..1 integer      "Service Level TRN"     "Service level TRN assigned by the payer if a questionnaire is required."
   * item            1..1 CodeableConcept "e.g., ICD10, HCPCS, NDC"  "The specific procedure, item, medication, appointment, nutrition that is the subject of the order."
@@ -41,15 +41,15 @@ Description: "A logical model describing the information that ought to be captur
   * responsesRequired 0..1 integer  "Number of responses"  "Number of responses (initial and any with result pended) for the service item."
   * aaaCodes 0..* BackboneElement "AAA codes returned" "Any AAA codes returned during the exchange."
     * loopID 1..1 code "see X12 loop IDs" "X12 loop ID."
-    * aaaCode 1..1 code "approved | modified | deined" "AAA error code returned in the response."
+    * aaaCode 1..1 code "X12 AAA reject reason code" "AAA reject reason code returned in the response."
   * locationType 0..1 code "inpatient | outpatient | home" "The site where the service will be performed."
   * result  0..1  code "approved | modified | denied | pended | cancelled"  "Final result of the specific service item."
   * denialReason 0..1 code "Denial Reason" "A code specifying the reason why the item was denied."
-* supportingDoc  0..1  url "Documentation submitted as part of PAS Bundle"  "The URL of the questionnaire that was the basis for the questionnaireResponse submitted as part of the PAS bundle for the specific service item."
+* supportingDoc  0..1  url "Questionnaire for documentation submitted as part of the PAS Bundle"  "The URL of the questionnaire that was the basis for a QuestionnaireResponse submitted as part of the PAS Bundle."
 * requestedDoc 0..* BackboneElement "Documentation requested via 278 response" "Documentation requested via 278 response."
   * docRequest 1..*  CodeableConcept "Coded requests for additional documentation" "Coded requests for documentation in the 278 response. May be LOINC codes as determined by HIPAA tab or X12 codes from the PWK01 element."
   * timeRequested 1..1 dateTime "Date/Time of initial request" "Date/Time of initial request for this item (MAY be part of the initial submission or part an update."
-  * timeSubmitted 0..1 dateTime "Date/Time of final result" "Date/Time of final result for this item (MAY be part of the initial submission or part an update."
+  * timeSubmitted 0..1 dateTime "Date/Time documentation was submitted" "Date/Time that the requested documentation for this item was submitted (MAY be part of the initial submission or part of an update)."
   * submissionMethod 0..1 code "CDex | portal | fax | x12 | other" "The technical method used to submit the requested additional documentation."
 * exceptionSubmission 0..1 boolean "True if exchange is based on the exception grant" "Indicator that exchange was performed under an exception grant from the National Standard Group."
 * businessLine  0..1 CodeableConcept "e.g., MedicareAdvantage"              "A code that indicates which type of insurance the patient is covered by."
