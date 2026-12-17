@@ -952,7 +952,7 @@
     }],
     "key" : "spec-30",
     "conformance" : ["SHALL"],
-    "requirement" : "The Bundle **SHALL** start with a [ClaimResponse](StructureDefinition-profile-claimresponse-base.html) entry that contains information mapped from the 278 response."
+    "requirement" : "The Bundle **SHALL** start with a [ClaimResponse](StructureDefinition-profile-claimresponse.html) entry that contains information mapped from the 278 response."
   },
   {
     "extension" : [{
