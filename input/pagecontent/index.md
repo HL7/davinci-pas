@@ -55,12 +55,15 @@ This implementation guide (and the menu for it) is organized into the following 
   * [ePA Coordinators](epaWorkflow.html) acknowledges that neither the payer nor provider systems involved in PAS are monolithic and shows how the various components of provider and payer systems might interact with "ePA Coordinator" systems to satisfy the requirements of this IG
 * *Specification* - Pages that set conformance expectations
   * [Conformance Expectations](conformance.html) defines base language and expectations for declaring conformance with the guide
-  * [Request for Additional Info](additionalinfo.html) covers considerations around data access, protection, and similar concepts that apply to all implementations
-  * [HIPAA Regulations](regulations.html) covers considerations around data access, protection, and similar concepts that apply to all implementations
+  * [Conformance Details](conformancedetails.html) provides a table of the narrative conformance statements found throughout this guide
+  * [Technical Specification](specification.html) describes how prior authorization requests are submitted, responded to, updated and queried
+  * [Request for Additional Information](additionalinfo.html) describes how a payer requests additional information for a prior authorization and how that information is provided using CDex and DTR
+  * [HIPAA Regulations](regulations.html) summarizes the HIPAA regulations that are relevant to the use of this implementation guide
   * [Privacy, Safety, and Security](privacy.html) covers considerations around data access, protection, and similar concepts that apply to all implementations
   * [Metrics](metrics.html) provides a logical model describing how to capture data that may be relevant to measuring or reporting on PAS use
 * *FHIR Artifacts*
   * [Overview](fhirArtifacts.html) introduces and provides links to the profiles and other FHIR artifacts used in this implementation guide
+  * [Terminology](terminology.html) lists the value sets and code systems defined in this guide
   * [Artifacts](artifacts.html) points to the complete list of artifacts defined in this guide
 * *Base Specifications* - Quick links to the various specifications this guide derives from
 * *Support* - Links to help with use of this guide
