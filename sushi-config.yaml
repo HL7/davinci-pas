@@ -75,6 +75,12 @@ dependencies:
     id: subscriptions
     reason: |
       Needed to reference the Subscription resource for notifications about claim updates
+  hl7.fhir.us.carin-bb:
+    uri: http://hl7.org/fhir/us/carin-bb/ImplementationGuide/hl7.fhir.us.carin-bb
+    version: 2.0.0
+    id: carinbb
+    reason: |
+      Defines the payer identifier type code used on PAS organization identifiers
   hl7.fhir.uv.tools.r4:
     id: tools
     uri: http://hl7.org/fhir/tools/ImplementationGuide/hl7.fhir.uv.tools
@@ -93,7 +99,7 @@ parameters:
   term-params-in-artifacts: true
   pin-canonicals: pin-multiples
   version-comparison: 
-   - 2.1.0
+   - 2.2.1
   shownav: true
   toggle-changes: true
 copyrightYear: 2020+

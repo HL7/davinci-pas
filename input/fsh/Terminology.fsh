@@ -4,7 +4,7 @@ IG-specific terminology
 ValueSet: MetricDataSource
 Title: "Metric Data Source"
 Description: "A list of codes indicating the perspective from which metric data was captured"
-* ^status = #draft
+* ^status = #active
 * ^experimental = false
 * PASTempCodes#payer-src
 * PASTempCodes#provider-src
@@ -13,7 +13,7 @@ Description: "A list of codes indicating the perspective from which metric data 
 CodeSystem: PASTempCodes
 Title: "PAS Temporary Codes"
 Description: "Codes temporarily defined as part of the PAS implementation guide.  These will eventually migrate into an officially maintained terminology (likely either SNOMED CT or HL7's UTG code systems)."
-* ^status = #draft
+* ^status = #active
 * ^experimental = false
 * ^caseSensitive = true
 * ^hierarchyMeaning = #is-a

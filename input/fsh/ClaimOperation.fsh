@@ -7,7 +7,7 @@ Usage: #definition
 * url = "http://hl7.org/fhir/us/davinci-pas/OperationDefinition/Claim-submit"
 * name = "ClaimSubmit"
 * title = "Submit a Prior Authorization Request for adjudication"
-* status = #draft
+* status = #active
 * kind = #operation
 * description = "This operation is used to submit a PreAuthorization Claim Request for adjudication as a Bundle containing the PASClaimRequest and other referenced resources for processing. The only input parameter is the single Bundle resource with a PASClaimRequest instance (along with other referenced resources) and the only output is a single Bundle with a PASClaimResponse (and other referenced resources) or an OperationOutcome resource.  This is a variant of the FHIR Core Claim $submit operation."
 * code = #submit
@@ -40,7 +40,7 @@ Usage: #definition
 * url = "http://hl7.org/fhir/us/davinci-pas/OperationDefinition/Claim-inquiry"
 * name = "ClaimInquiry"
 * title = "Search for a Prior Authorization Response by example"
-* status = #draft
+* status = #active
 * kind = #operation
 * description = "This operation is used to make a search for a Prior Authorization Response by example.  This Prior Authorization $inquire operation is a query-by-example that follows the X12 278 Inquiry rules.  The only input parameter is the single Bundle resource with a PASClaimInquiry instance (along with other referenced resources) and the output is a Parameters object with 0..* Claim Inquiry Response Bundles included as the query results."
 * code = #inquire
@@ -83,7 +83,7 @@ Usage: #definition
 * name = "PASEHR"
 * status = #active
 * experimental = false
-* date = "2023-08-08"
+* date = "2026-12-16"
 * description = "Capabilities required for an EHR participating in a PAS Exchange."
 * kind = #requirements
 * fhirVersion = #4.0.1
@@ -121,7 +121,7 @@ Usage: #definition
 * name = "PASIntermediary"
 * status = #active
 * experimental = false
-* date = "2023-08-08"
+* date = "2026-12-16"
 * description = "Capabilities required for an Intermediary participating in a PAS Exchange."
 * kind = #requirements
 * fhirVersion = #4.0.1
