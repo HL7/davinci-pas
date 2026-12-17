@@ -48,8 +48,8 @@ The table briefly describes each action along with:
  
 {::options parse_block_html="false" /}
 <figure>
-  <img style="padding-top:0;padding-bottom:30px" width="800px" src="epainteractions.svg" alt="PAS/CDex Provider HIT / ePA Coordinator Intractions"/>
-  <figcaption>Figure 5.3 - PAS/CDex Provider HIT / ePA Coordinator Intractions</figcaption>
+  <img style="padding-top:0;padding-bottom:30px" width="800px" src="epainteractions.svg" alt="PAS/CDex Provider HIT / ePA Coordinator Interactions"/>
+  <figcaption>Figure 5.3 - PAS/CDex Provider HIT / ePA Coordinator Interactions</figcaption>
 </figure>
 {::options parse_block_html="true" /}
 

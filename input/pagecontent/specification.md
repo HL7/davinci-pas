@@ -161,7 +161,7 @@ Business errors that are a part of the processing of the 278 payload, e.g., in t
 See the [OperationOutcome resource]({{site.data.fhir.path}}operationoutcome.html) for more information.
 
 ##### Prior Authorization Workflow Diagrams
-Here are two workflow diagrams that show the sending of a request, the receiving of a response, and optional error handing.  The diagrams show an optional second intermediary.
+Here are two workflow diagrams that show the sending of a request, the receiving of a response, and optional error handling.  The diagrams show an optional second intermediary.
 
 {::options parse_block_html="false" /}
 <figure>
@@ -209,7 +209,7 @@ Each Bundle in the response will have a [Claim Inquiry Response instance](Struct
 </p>
 
 Notes:
-* §spec-46^payer:the returned ClaimResponse **SHALL** include the current results for all submitted items, including any items changed or canceled since the original authoriation request.§ (See [Updating authorization requests](#updating-authorization-requests) below.)
+* §spec-46^payer:the returned ClaimResponse **SHALL** include the current results for all submitted items, including any items changed or canceled since the original authorization request.§ (See [Updating authorization requests](#updating-authorization-requests) below.)
 * §spec-47^client,payer:if a specific reference number (either the REF-NT or REF-BB) is submitted and is not the 'current' number (because subsequent additions/changes/cancellations have been made to the prior authorization request), the returned record **SHALL** be the current authorization response - even though it no longer has the same identifier.§ §spec-48^payer:i.e., If a search is for a 'replaced' prior authorization, the search result **SHALL** include the 'current' prior authorization response for the most recent replacing prior authorization request.§
 * §spec-49^payer:systems **MAY** withhold information about prior authorizations that are 'open' but are deemed to be not relevant to the provider (e.g., prior authorization requests for sensitive care where the requesting provider is neither the ordering nor rendering provider) who is checking for the prior authorization status if not searching by a specific Claim identifier.§ §spec-50^payer:In such situations the response **SHOULD** include an OperationOutcome warning that some prior authorizations have been suppressed and provide an alternative mechanism (e.g., telephone number) to provide further information if needed.§
 

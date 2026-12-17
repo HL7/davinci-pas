@@ -76,7 +76,7 @@ This version includes changes that arose while updating the guide based on ticke
 * [FHIR-53997](https://jira.hl7.org/browse/FHIR-53997) - Added new clarification to section 7.2.7.1 *(clarification)* [link](specification.html#FHIR-53997)
 * [FHIR-54423](https://jira.hl7.org/browse/FHIR-54423) - Added CDex as a base spec and dependency in sushi-config file *(clarification)* 
 * [FHIR-55402](https://jira.hl7.org/browse/FHIR-55402) - Clarified Claim.status and Claim.type *(clarification)* [link](StructureDefinition-profile-claim.html)
-* [FHIR-55616](https://jira.hl7.org/browse/FHIR-55616) - Update statment on Claim.identifier for inquiries *(clarification)* [link](specification.html#FHIR-55616)
+* [FHIR-55616](https://jira.hl7.org/browse/FHIR-55616) - Update statement on Claim.identifier for inquiries *(clarification)* [link](specification.html#FHIR-55616)
 * [FHIR-55621](https://jira.hl7.org/browse/FHIR-55621) - Add disclaimer on examples re: X12 situational rules *(clarification)* [link](fhirArtifacts.html#FHIR-55621)
 * [FHIR-55643](https://jira.hl7.org/browse/FHIR-55643) - Add conformance statements about zipcodes in address *(clarification)*
 * [FHIR-55667](https://jira.hl7.org/browse/FHIR-55667) - Clarify that all applicable US Core profiles are required to be supported*(clarification)*
@@ -90,7 +90,7 @@ This version includes changes that arose while updating the guide based on ticke
 * [FHIR-55718](https://jira.hl7.org/browse/FHIR-55718) - Update the Subscriptions section to be clearer *(clarification)* [link](specification.html#FHIR-55718)
 * [FHIR-55722](https://jira.hl7.org/browse/FHIR-55722) - Added links to the subscription section of Specification to the Subscription profile and topic pages *(clarification)* [profile](StructureDefinition-profile-subscription.html) [topic](SubscriptionTopic-PASSubscriptionTopic.html)
 * [FHIR-55730](https://jira.hl7.org/browse/FHIR-55730) - Updated Updating Authorization Requests section in Specification page *(correction)* [link](specification.html#FHIR-55730)
-* [FHIR-55734](https://jira.hl7.org/browse/FHIR-55734) - Added pointer to relevent section in specification page to Claim Update profile *(correction)* [link](StructureDefinition-profile-claim-update.html)
+* [FHIR-55734](https://jira.hl7.org/browse/FHIR-55734) - Added pointer to relevant section in specification page to Claim Update profile *(correction)* [link](StructureDefinition-profile-claim-update.html)
 * [FHIR-55735](https://jira.hl7.org/browse/FHIR-55735) - Fixed conformance statement rendering issues *(clarification)*
 * [FHIR-55736](https://jira.hl7.org/browse/FHIR-55736) - Added pointers to relevant sections in specification page to Claim Submit and Inquiry pages *(correction)* [Submit](OperationDefinition-Claim-submit.html) [Inquiry](OperationDefinition-Claim-inquiry.html)
 * [FHIR-55909](https://jira.hl7.org/browse/FHIR-55909) - Added conformance statement about when payers can request additional information *(clarification)* [link](additionalinfo.html#FHIR-55909)
@@ -171,10 +171,10 @@ This version includes changes due to comments raised by the community since 2.1.
   * Added invariant that Claim or ClaimResponse must be the first entry
 * Claim
   * Added guidance that sequence numbers will be the same across all instances of the claim and claim response
-  * Restricted SupportingInfo DischareDates slice to only be a date
+  * Restricted SupportingInfo DischargeDates slice to only be a date
   * Added new DocumentInformation extension to SupportingInfo AdditionalInformation slice
 * ClaimResponse
-  * Added DataAbsentReason extension to ClaimReponse.request
+  * Added DataAbsentReason extension to ClaimResponse.request
   * Added guidance that sequence numbers will be the same across all instances of the claim and claim response
   * Made item.noteNumber and processNote Must-Support in ClaimResponse and ClaimInquiryResponse
 * PractitionerRole
@@ -194,7 +194,7 @@ This version includes changes due to comments raised by the community since 2.1.
 * [FHIR-48904](https://jira.hl7.org/browse/FHIR-48904) - Added text to Timing.repeat.boundsDuration short *(correction)* [link](StructureDefinition-profile-datatype-timing.html)
 * [FHIR-48978](https://jira.hl7.org/browse/FHIR-48978) - Updated figure 3.2 in AdditionalInformation *(correction)* [link](additionalinfo.html)
 * [FHIR-49091](https://jira.hl7.org/browse/FHIR-49091) - Moved sentence to correct section of filter criteria *(correction)* [link](specification.html)
-* [FHIR-49092](https://jira.hl7.org/browse/FHIR-49092) - Updated wording in 6.2.8 to indicate systems other than the submitting system cannot use subscrptions *(correction)* [link](specification.html)
+* [FHIR-49092](https://jira.hl7.org/browse/FHIR-49092) - Updated wording in 6.2.8 to indicate systems other than the submitting system cannot use subscriptions *(correction)* [link](specification.html)
 * [FHIR-49149](https://jira.hl7.org/browse/FHIR-49149) - Capitalized conformance language *(correction)* [link](conformance.html)
 * [FHIR-49870](https://jira.hl7.org/browse/FHIR-49870) - Corrected Base Specs links *(correction)*
 * [FHIR-50092](https://jira.hl7.org/browse/FHIR-50092) - Added 'cancelled' to list of permitted .result values in logical model *(correction)* [link](StructureDefinition-PASMetricData.html)
@@ -252,7 +252,7 @@ This version updates the guide to be compliant with US Core v3.1.0, v6.0.1, and 
 * [FHIR-48323](https://jira.hl7.org/browse/FHIR-48323) - PAS Practitioner - defined slices should require .value to be populated if they are present
 * [FHIR-46543](https://jira.hl7.org/browse/FHIR-46543) - FHIR validator throws an error for communicatedDiagnosis extension which is valid extension slice under ClaimResponse.item
 * [FHIR-46621](https://jira.hl7.org/browse/FHIR-46621) - PAS Request Bundle can't link to PASClaim
-* [FHIR-48322](https://jira.hl7.org/browse/FHIR-48322) - PAS Organization Base - defined slices should require .value to be populated if they are presnt
+* [FHIR-48322](https://jira.hl7.org/browse/FHIR-48322) - PAS Organization Base - defined slices should require .value to be populated if they are present
 * [FHIR-48312](https://jira.hl7.org/browse/FHIR-48312) - Add date invariants to .accident.date and .serviced[x]
 * [FHIR-47128](https://jira.hl7.org/browse/FHIR-47128) - PAS Update: preserve original and updated claim relationship in X12 278
 * [FHIR-46622](https://jira.hl7.org/browse/FHIR-46622) - Clarify attachment types
@@ -412,7 +412,7 @@ This section provides an overview of the significant changes in Version 2.0.0 of
 - The Additional Information supporting info section has had a note added to indicate that the PASDocumentReference profile is the preferred profile for sending extra documentation. (FHIR-31024)
 - New Identifier profile created (PASIdentifier) with the required extensions and uses of Identifier in Claim and ClaimResponse profiles changed to PASIdentifier. (FHIR-31025, FHIR-31372)
 - Added CommunicatedDiagnosis to ClaimResponse and ClaimInquiryResponse. (FHIR-31086, FHIR-31370)
-- Changed Certification Issue Date, Certification Effective Date, and Certifacation Expiration Date to be a date or a period to handle searching by a range. (FHIR-31373)
+- Changed Certification Issue Date, Certification Effective Date, and Certification Expiration Date to be a date or a period to handle searching by a range. (FHIR-31373)
 - Added short descriptions to every use of an extension and every Claim.supportingInfo slice. (FHIR-31414)
 - Added a note to any value set that includes CPT and HCPCS codes that X12 will identify those codes as being HCPCS no matter what was originally sent in. (FHIR-31630)
 - Created a PASOrganization profile on Organization and used the PASIdentifier datatype on Practitioner and Organization. (FHIR-32427)

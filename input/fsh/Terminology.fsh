@@ -44,7 +44,7 @@ Description: "Codes temporarily defined as part of the PAS implementation guide.
 * #patientreasonforvisit "Patient Reason For Visit" "The diagnosis given as why the patient came to the hospital."
 
 // PAS Communication Request Medium
-* #CDEX "CDex Submit-Attachment" "Via a CDex Submitt-Attachment operation"
+* #CDEX "CDex Submit-Attachment" "Via a CDex Submit-Attachment operation"
 
 // PAS Task Codes
 * #attachment-request-code "Attachment Request Code" "Attachments are identified by LOINC or PWK01 codes"

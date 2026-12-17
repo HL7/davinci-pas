@@ -41,7 +41,7 @@ This version of the Implementation Guide does not support all of the use cases t
 
 1.  Loop 2000E, Segment CRC
     * Ambulance Certification
-    * Chiropractic Cerfication
+    * Chiropractic Certification
     * Durable Medical Equipment
     * Oxygen Therapy Certification
     * Functional Limitations
