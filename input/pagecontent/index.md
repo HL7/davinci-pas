@@ -3,7 +3,7 @@ This STU update of the specification reflects changes based on implementer feedb
 
 This specification is a Standard for Trial Use.  It is expected to continue to evolve and improve through connectathon testing and feedback from early adopters.
 
-Feedback is welcome.  Requests for change may be submitted through the [FHIR change tracker](http://hl7.org/fhir-issues) indicating "US Da Vinci PAS" as the specification.  Questions should be raised on the [PAS Zulip stream](https://chat.fhir.org/#narrow/stream/1208874-Da-Vinci-PAS).
+Feedback is welcome.  Requests for change may be submitted through the [FHIR change tracker](http://hl7.org/fhir-issues) indicating "US Da Vinci PAS" as the specification.  Questions should be raised on the [PAS Zulip stream](https://chat.fhir.org/#narrow/stream/208874-Da-Vinci-PAS).
 
 Individuals interested in participating in the Da Vinci Burden Reduction project or other HL7 Da Vinci projects can find information about Da Vinci [here](http://www.hl7.org/about/davinci).
 

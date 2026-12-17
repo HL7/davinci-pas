@@ -30,7 +30,7 @@ specific to FHIR.  Before reading this implementation guide, it is important to 
 
 This implementation guide supports the [R4]({{site.data.fhir.path}}index.html) version of the FHIR standard.
 
-This implementation guide also builds on the [US Core]({{site.data.fhir.hl7_fhir_us_core}}) Implementation Guide and implementers need to familiarize themselves with the profiles in that IG.
+This implementation guide also builds on the [US Core]({{site.data.fhir.ver.uscore7}}) Implementation Guide and implementers need to familiarize themselves with the profiles in that IG.
 
 Implementers should also familiarize themselves with the FHIR resources used within the guide:
 
@@ -42,7 +42,7 @@ Implementers should also familiarize themselves with the FHIR resources used wit
     </tr>
   </thead>
   <tbody>
-    <tr><td><a href="http://hl7.org/fhir/r5/actordefinion.html">ActorDefinition</a></td><td>Used to help identify the entities that are subject to conformance expectations (pre-adopted from R5)</td></tr>
+    <tr><td><a href="http://hl7.org/fhir/r5/actordefinition.html">ActorDefinition</a></td><td>Used to help identify the entities that are subject to conformance expectations (pre-adopted from R5)</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}bundle.html">Bundle</a></td><td>Used when delivering collections of resources in a PAS operation</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}capabilitystatement.html">CapabilityStatement</a></td><td>Used to define conformance expectations for this guide</td></tr>
     <tr><td><a href="{{site.data.fhir.path}}claim.html">Claim</a></td><td>The main resource that contains the information about what is being requested to be authorized</td></tr>
