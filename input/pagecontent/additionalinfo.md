@@ -62,9 +62,9 @@ A Task.code of either “attachment-request-code” or “attachment-request-que
 * If the code is “attachment-request-questionnaire”, the provider system uses Documentation Templates and Rules (DTR) to complete the Questionnaire referenced in the "questionnaires-needed" input parameter.
 * When either code is present, the provider system uses the $submit-attachment operation to return the information to the endpoint provided in “payer-url” input parameter.
 
-The Task.requester.identifier and Task.owner.reference represents the Payer ID
-The Task.for references the Patient information.
-The Task.reasonReference references the Prior Authorization request.
+* The Task.requester.identifier and Task.owner.reference represents the Payer ID
+* The Task.for references the Patient information.
+* The Task.reasonReference references the Prior Authorization request.
 
 The Task.input provides for the following information:
 

@@ -5,7 +5,7 @@
   {% assign r_type = r_hash[0] | split: '/' | first %}
   {%- assign r = r_hash[1] -%}
   {%- if r_type == include.type %}
-    {% assign my_types =  my_types | append: ","s | append: r.name %}
+    {% assign my_types =  my_types | append: "," | append: r.name %}
   {%- endif -%}
 {% endfor %}
 {% assign my_array = my_types | split: "," %}

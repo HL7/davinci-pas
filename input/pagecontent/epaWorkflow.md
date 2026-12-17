@@ -11,13 +11,14 @@ The following drawing demonstrates the PAS Workflow exchanges between an integra
 
  
 The following drawing provides additional detail regarding the exchanges between a Provider ePA Coordinator, multiple Provider HIT systems and the payer.  The boxes below the workflow drawing indicate the activities of the various components. From left to right: 1) the Provider HIT systems, 2) the Provider ePA coordinator, and 3) the Payer HIT. The numbered workflow in the Provider ePA Coordinator indicates the inputs from the example Provider HIT systems that are involved in creating the exchanges between the Provider HIT and the Intermediary. This includes:
-1)	Initiating PAS
-2)	Retrieving HIT information for the PA bundle
-3)	Receiving the decision
-4)	Subscribing to updates
-5)	Sending status updates (including updates and cancels)
-6)	Receiving decisions (for PACS systems, if necessary)
-7)	Retrieving documentation based on feedback in the X12 278 PWK01 or HI LOINC codes
+
+1. Initiating PAS
+2. Retrieving HIT information for the PA bundle
+3. Receiving the decision
+4. Subscribing to updates
+5. Sending status updates (including updates and cancels)
+6. Receiving decisions (for PACS systems, if necessary)
+7. Retrieving documentation based on feedback in the X12 278 PWK01 or HI LOINC codes
  
 {::options parse_block_html="false" /}
 <figure>
@@ -29,18 +30,21 @@ The following drawing provides additional detail regarding the exchanges between
 
  
 The following graphic and associated table provide an example of the type of interactions that will need to be supported between an ePA coordinator and the various Provider HIT components.  These interactions include:
-1)	Initiating PAS
-2)	Retrieving HIT information for the PA bundle
-3)	Receiving the decision
-4)	Subscribing to updates
-5)	Sending status updates (including updates and cancels)
-6)	Receiving decisions (for PACS systems, if necessary)
-7)	Retrieving documentation based on feedback in the X12 278 PWK01 or HI LOINC codes
+
+1. Initiating PAS
+2. Retrieving HIT information for the PA bundle
+3. Receiving the decision
+4. Subscribing to updates
+5. Sending status updates (including updates and cancels)
+6. Receiving decisions (for PACS systems, if necessary)
+7. Retrieving documentation based on feedback in the X12 278 PWK01 or HI LOINC codes
+
 The table briefly describes each action along with:
-•	Provider systems impacted, 
-•	Provider API requirements
-•	ePA Coordinator API requirements
-•	Comments regarding each transaction 
+
+* Provider systems impacted, 
+* Provider API requirements
+* ePA Coordinator API requirements
+* Comments regarding each transaction 
  
 {::options parse_block_html="false" /}
 <figure>

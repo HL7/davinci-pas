@@ -40,13 +40,13 @@ This implementation guide also supports business requirements around the managem
 This version of the Implementation Guide does not support all of the use cases that the current X12 278 Prior Authorization Request supports.  The following list highlights the segments that are not currently mapped/supported by the FHIR profiles in this guide:
 
 1.  Loop 2000E, Segment CRC
-    a. Ambulance Certification
-    b. Chiropractic Cerfication
-    c. Durable Medical Equipment
-    d. Oxygen Therapy Certification
-    e. Functional Limitations
-    f. Activities Permitted
-    g. Mental Status
+    * Ambulance Certification
+    * Chiropractic Cerfication
+    * Durable Medical Equipment
+    * Oxygen Therapy Certification
+    * Functional Limitations
+    * Activities Permitted
+    * Mental Status
 2. Loop 2000E, Segment CR1 - Ambulance Transport
 3. Loop 2000E, Segment CR2 - Spinal Manipulation Service
 4. Loop 2000E, Segment CR5 - Home Oxygen Therapy
