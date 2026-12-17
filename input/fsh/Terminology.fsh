@@ -156,7 +156,7 @@ Description: "This set of codes identifies where services were, or may be, perfo
 
 ValueSet: X12278RequestedServiceType
 Title: "X12 278 Requested Service Type"
-Description: "This set of codes identifies what service is being requested.  For queries, if the query is not searching for a specific service type, the not-applicable data absent reason code can be used.  It is a combination of X12 Service Type codes, CPT (HCPCS I) and HCPCS II procedure code modifiers, ICD-9 Procedure codes, ICD-10 Procedure codes, and NDC Drug codes.  NOTE: HCPCS Level 1 Codes are the CPT codes so either code system could be used to send the codes.  When receiving the codes from an X12 system, the system returned will be HCPCS even if it was initially sent as a CPT code."
+Description: "This set of codes identifies what service is being requested.  For queries, if the query is not searching for a specific service type, the not-applicable data absent reason code can be used.  It is a combination of X12 Service Type codes, CPT (HCPCS I) and HCPCS II procedure codes, ICD-9 Procedure codes, ICD-10 Procedure codes, and NDC Drug codes.  NOTE: HCPCS Level 1 Codes are the CPT codes so either code system could be used to send the codes.  When receiving the codes from an X12 system, the system returned will be HCPCS even if it was initially sent as a CPT code."
 * ^copyright = "Current Procedural Terminology (CPT) is copyright 2020 American Medical Association. All rights reserved.
 X12 codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * ^experimental = false
