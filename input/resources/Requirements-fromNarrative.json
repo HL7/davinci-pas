@@ -1152,9 +1152,13 @@
     "requirement" : "Implementers **SHALL** support subscriptions to provide the final response."
   },
   {
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
+      "valueId" : "payer"
+    }],
     "key" : "spec-52",
     "conformance" : ["SHALL"],
-    "requirement" : "^payerServers **SHALL** permit access to the prior authorization response to systems other than the original submitter."
+    "requirement" : "Servers **SHALL** permit access to the prior authorization response to systems other than the original submitter."
   },
   {
     "extension" : [{

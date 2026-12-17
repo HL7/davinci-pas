@@ -224,7 +224,7 @@ Note: There are use-cases for multiple systems potentially needing to check on t
 * the patient's caregivers
 * other members of the patient's care team
 
-As a result, queries seeking the status of the prior authorization response may come from multiple systems. §spec-52:^payerServers **SHALL** permit access to the prior authorization response to systems other than the original submitter.§ §spec-53^payer:They **SHALL** require a match on the patient member or subscriber id (identifier on the Claim.patient) plus the ordering and/or rendering provider identifier, i.e., the provider's NPI.§
+As a result, queries seeking the status of the prior authorization response may come from multiple systems. §spec-52^payer:Servers **SHALL** permit access to the prior authorization response to systems other than the original submitter.§ §spec-53^payer:They **SHALL** require a match on the patient member or subscriber id (identifier on the Claim.patient) plus the ordering and/or rendering provider identifier, i.e., the provider's NPI.§
 
 >We recognize that knowledge of the Patient member or subscriber identifier may not be sufficient access-control for subsequent queries.  We are looking for implementer feedback on this, in particular, on how to pass information through the X12 inquiry mechanism to the payer that helps attest to the 'right to know'.
 {: .stu-note}
