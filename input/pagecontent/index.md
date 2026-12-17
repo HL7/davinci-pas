@@ -43,7 +43,7 @@ When using PAS under the [CMS granted exception](https://confluence.hl7.org/disp
 ### CMS Enforcement Discretion
 The Office of Burden Reduction and Health Informatics (OBRHI) National Standards Group (NSG) announced an enforcement discretion that they would not enforce the requirement to use the X12 278 for prior authorization if the covered entities were using the Fast Healthcare Interoperability Resources (FHIR) based Prior Authorization API as described in the CMS Interoperability and Prior Authorization final rule (CMS-0057-F). This allows the payer to return a prior authorization number for use in the X12 837 in coverage extension of the CRD and DTR IGs or as part of the all FHIR exchange of the Prior Authorization Response Bundle in the PAS IG.
 
-When covered entities are operating under the enforcement discretion, the trading partners can disregard any requirements in this Implementation Guide to translate the PAS FHIR Bundle into or out of the X12 278.  The defined PAS FHIR request bundles can then be transmitted intact between the provider and payer.  The PAS FHIR response bundles can also be be transmitted intact between the payer and the provider.
+When covered entities are operating under the enforcement discretion, the trading partners can disregard any requirements in this Implementation Guide to translate the PAS FHIR Bundle into or out of the X12 278.  The defined PAS FHIR request bundles can then be transmitted intact between the provider and payer.  The PAS FHIR response bundles can also be transmitted intact between the payer and the provider.
 
 ### Content and Organization
 This implementation guide (and the menu for it) is organized into the following sections:

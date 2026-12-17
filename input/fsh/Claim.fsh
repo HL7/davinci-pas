@@ -20,7 +20,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 * identifier.system ^short = "SHOULD use a scheme of 'urn:trnorg:<TRN03>'"
 * status MS
 * status = #active
-* status ^short = "This is fixed to active even if the CertificationType is indicating that the Claim is to be canceled as it reflects that status of this instance and not the overall Claim"
+* status ^short = "This is fixed to active even if the CertificationType is indicating that the Claim is to be canceled as it reflects the status of this instance and not the overall Claim"
 * type from ClaimTypes
 * type ^short = "This is used as a high-level mapping of the X12 UM03 field"
 * use MS
@@ -102,7 +102,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 * item.extension[certificationType] ^short = "A code representing the type of certification being requested (UM02)"
 * item.extension[productOrServiceCodeEnd] ^short = "Used to provide the last code in a series of codes for the service being requested."
 * item.sequence MS
-  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, eg the Claim, ClaimResponse, and Claim Update and its ClaimResponse"
+  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, e.g., the Claim, ClaimResponse, and Claim Update and its ClaimResponse"
 * item.careTeamSequence MS
 * item.diagnosisSequence MS
 * item.informationSequence MS
@@ -130,7 +130,7 @@ Description: "PAS constraints on Claim resource that are common to both the requ
 * supportingInfo ^slicing.discriminator.type = #value
 * supportingInfo ^slicing.discriminator.path = "category"
 * supportingInfo ^slicing.rules = #open
-* supportingInfo ^slicing.description = "Slice based on the different types of supporting information that can be included in a authorization request."
+* supportingInfo ^slicing.description = "Slice based on the different types of supporting information that can be included in an authorization request."
 * supportingInfo contains PatientEvent 0..1 MS and AdmissionDates 0..1 MS and DischargeDates 0..1 MS
 
 * supportingInfo[PatientEvent] ^short = "Information about the dates of the event that are being requested."
@@ -288,7 +288,7 @@ Description: "PAS constraints on Claim resource when submitting an inquiry for e
 	CertificationExpirationDate named certExpirationDate 0..1 MS and
 	CertificationEffectiveDate named certEffectiveDate 0..1 MS and
 	ReviewActionCode named reviewActionCode 0..1 MS
-* item.extension[certIssueDate] ^short = "The specific date or period within when which item's preauthorization was issued."
+* item.extension[certIssueDate] ^short = "The specific date or period within which this item's preauthorization was issued."
 * item.extension[certExpirationDate] ^short = "The specific date or period within which this item's preauthorization expires."
 * item.extension[certEffectiveDate] ^short = "The specific date or period within which this item's preauthorization became effective."
 * item.extension[reviewActionCode] ^short = "The code describing the result of the review."

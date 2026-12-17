@@ -32,7 +32,7 @@ Here is a list of JIRA issues that were applied in this technical correction:
 Minor technical correction that only changed formatting
 
 ### Version = 2.2.0
-No additional changes changes other than technical corrections
+No additional changes other than technical corrections
 
 ### Version = 2.2.0-snapshot
 This version includes changes that arose while updating the guide based on tickets raised during the ballot.
@@ -406,7 +406,7 @@ This section provides an overview of the significant changes in Version 2.0.0 of
 - Changed the modifier value in the AuthorizedDetail extension to be 0..* instead of 0..1. (FHIR-30884)
 - Added an extension for state to the new PASIdentifier datatype. (FHIR-30885).
 - Added a constraint to all dates that are used to ensure that a full date is being sent. (FHIR-30886)
-- The Admission date period was change to two separate periods to handle a range of admission dates and a separate range of discharge dates. (FHIR-30887)
+- The Admission date period was changed to two separate periods to handle a range of admission dates and a separate range of discharge dates. (FHIR-30887)
 - Fix the extensions on CommunicationRequest to be on the CommunicationRequest.payload where they were intended. (FHIR-30888)
 - All references on elements that are marked as Must Support now reference either PAS or US-Core profiles. (FHIR-30890)
 - The Additional Information supporting info section has had a note added to indicate that the PASDocumentReference profile is the preferred profile for sending extra documentation. (FHIR-31024)

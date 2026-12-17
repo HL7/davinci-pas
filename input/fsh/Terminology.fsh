@@ -66,7 +66,7 @@ Description: "Codes temporarily defined as part of the PAS implementation guide.
  
 ValueSet: PASTaskCodes
 Title: "PAS Task Codes"
-Description: "The code for the task that is request additional information."
+Description: "The code for the task that is requesting additional information."
 * ^experimental = false
 * PASTempCodes#attachment-request-code
 * PASTempCodes#attachment-request-questionnaire
@@ -91,7 +91,7 @@ Description: "Types of supporting information for a Prior Authorization Claim."
 
 ValueSet: PASCommunicationRequestMedium
 Title: "PAS Communication Medium"
-Description: "Types of channels that a communication request can be made"
+Description: "Types of channels through which a communication request can be made."
 * ^experimental = false
 * ^copyright = "These codes are listed within an X12 implementation guide (TR3) and maintained by X12. All X12 work products are copyrighted. See their website for licensing terms and conditions."
 * codes from system https://codesystem.x12.org/005010/756

@@ -7,7 +7,7 @@ Description: "PAS constraints on Task resource that is used to request additiona
 * obeys AttachmentNeeded
 * obeys QuestionnaireContext
 * identifier 1..* MS
-  * ^short = "Payers tracking identifier"
+  * ^short = "Payer's tracking identifier"
 * status 1..1 MS
 * status from http://hl7.org/fhir/us/davinci-hrex/ValueSet/hrex-task-status|1.1.0 (required)
 * intent 1..1 MS

@@ -48,7 +48,7 @@ Description: "PAS constraints on ClaimResponse resource that are common to both 
 * item.extension[admissionDates] ^short = "The authorized admission dates for this item."
 * item.extension[dischargeDate] ^short = "The authorized discharge date for this item."
 * item.itemSequence MS
-  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, eg the Claim, ClaimResponse, and Claim Update and its ClaimResponse"
+  * ^short = "Sequence numbers SHALL stay the same across all instances of the Prior Authorization, e.g., the Claim, ClaimResponse, and Claim Update and its ClaimResponse"
   * ^comment = "Each item returned on the PAS ClaimResponse SHALL echo the same item sequence number as that same item had on the Claim. The item.sequence element SHALL serve as the main tracing identifier of items throughout requests and responses."
 * item.adjudication MS
 * item.adjudication.extension contains ReviewAction named reviewAction 0..1 MS
@@ -105,12 +105,12 @@ Description: "PAS constraints on ClaimResponse resource that are common to both 
 * error.extension contains ErrorFollowupAction named followupAction 0..1 MS and ErrorElement named errorElement 0..1 MS and ErrorPath named errorPath 0..1 MS
 * error.extension[followupAction] ^short = "A code representing what action must occur to resolve this error."
 * error.extension[errorElement] ^short = "The specific X12 loop, segment, or element that this error information is about."
-* error.extension[errorPath] ^short = "The FHIRPath expression that indicates which FHIR element that this error information is about."
+* error.extension[errorPath] ^short = "The FHIRPath expression that indicates which FHIR element this error information is about."
 * error.code MS
 * error.code from X12278RejectReasonCodes (required)
 
 * extension contains ClaimResponseReviewer named claimResponseReviewer 0..1 MS
-* extension[claimResponseReviewer] ^short = "The responsible practitioner who reviewed to the request"
+* extension[claimResponseReviewer] ^short = "The responsible practitioner who reviewed the request"
 
 * extension contains ItemAuthorizedProvider named authorizedProvider 0..* MS
 
@@ -137,7 +137,7 @@ Description: "The details of the review action that is necessary for the authori
 * extension[reasonCode].valueCodeableConcept from X12278ReviewDecisionReasonCode (required)
 * extension[reasonCode] ^short = "Certification Action Code: indicates the reason for the approved, denied, or pended services"
 * extension[secondSurgicalOpinionFlag].value[x] only boolean
-* extension[secondSurgicalOpinionFlag] ^short = "Whether a second surgical opinion is need for approval"
+* extension[secondSurgicalOpinionFlag] ^short = "Whether a second surgical opinion is needed for approval"
 * ^context[+].type = #element
 * ^context[=].expression = "ClaimResponse.adjudication"
 * ^context[+].type = #element
@@ -215,7 +215,7 @@ Description: "The specific loop, segment, or element that this error information
 Extension: ErrorPath
 Id: extension-errorPath
 Title: "Error Path"
-Description: """The [FHIRPath](https://www.hl7.org/fhirpath/) expression that indicates which FHIR element that this error information is about.  The expression will start with the Bundle and can be followed to determine the specific element.
+Description: """The [FHIRPath](https://www.hl7.org/fhirpath/) expression that indicates which FHIR element this error information is about.  The expression will start with the Bundle and can be followed to determine the specific element.
 
 STU NOTE: We would like feedback during the STU period on whether this extension is sufficient for implementers to determine and display the errored element.
 
@@ -306,7 +306,7 @@ Description: "The claim item category being responded to."
 Extension: ClaimResponseReviewer
 Id: extension-claimResponseReviewer
 Title: "Claim Response Reviewer"
-Description: "The responsible practitioner who reviewed to the request."
+Description: "The responsible practitioner who reviewed the request."
 * extension contains wasHumanReviewedFlag 1..1 and
             reviewerNPI 0..1 and
             reviewerSpecialty 0..1   

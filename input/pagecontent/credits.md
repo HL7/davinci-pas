@@ -6,7 +6,7 @@ PAS is part of a set of projects in the Burden Reduction space that was first in
 
 
 ### Credits
-Primary author:
+Primary authors:
 
 * Jean Duteau (Dogwood Health Consulting)
 * Mary Kay McDaniel
@@ -47,7 +47,7 @@ Organizational participants included:
 * Carradora (Michael Flanigan)
 * Cerner (Hans Buitendijk)
 * Cigna (Marci Maisano, Megan Soccorso)
-* Centers for Medicare & Medicaid (Emily Calvert, Erica Ross, Lorraine Doo, Melanie Combs-Dyer, Michael Cabral, Melanie Jones, Scott Lawrence, Thomas Kessler)
+* Centers for Medicare & Medicaid Services (Emily Calvert, Erica Ross, Lorraine Doo, Melanie Combs-Dyer, Michael Cabral, Melanie Jones, Scott Lawrence, Thomas Kessler)
 * Cognosante (Mary Kay McDaniel, Louis Bedor)
 * eClinicalWorks (Phranil Mehta, Rohit Shinde)
 * Edifecs (John Kelly, Lindee Chin)

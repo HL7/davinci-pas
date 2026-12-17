@@ -14,7 +14,7 @@ The major requirements of administrative simplification affect:
 
 The complete suite of [HIPAA Administrative Simplification Regulations](https://www.hhs.gov/hipaa/for-professionals/privacy/laws-regulations/combined-regulation-text/index.html) can be found on the Health and Human Services (HHS) website at hhs.gov.
 
-The following entities are affected by the HIPAA administration simplification requirements:
+The following entities are affected by the HIPAA administrative simplification requirements:
 * All health plans, including Medicaid, Medicare, and commercial plans
 * Healthcare Providers who choose to transmit any information in an electronic form in connection with a transaction for which HHS has adopted a standard
 * Healthcare clearinghouses
@@ -77,11 +77,11 @@ The following is an excerpt from the CFR providing an exception for "direct data
 
 > § 162.103 Definitions  Defines Direct data entry as “means the direct entry of data (for example, using dumb terminals or web browsers) that is immediately transmitted into a health plan's computer.”
 
-Note: allows the use of an alternative transaction as long as it uses the “applicable” data content and data condition requirements of the standard – intended to support organization that cannot perform the standard transaction
+Note: allows the use of an alternative transaction as long as it uses the “applicable” data content and data condition requirements of the standard – intended to support organizations that cannot perform the standard transaction
 
 ---
 
-The following is an excerpt from the CFR providing the use a business associate (relevant sections bolded).
+The following is an excerpt from the CFR providing the use of a business associate (relevant sections bolded).
 
 > § 162.923   Requirements for covered entities. 
 >> (c) Use of a business associate. **A covered entity may use a business associate, including a health care clearinghouse, to conduct a transaction covered by this part.** If a covered entity chooses to use a business associate to conduct all or part of a transaction on behalf of the covered entity, the covered entity must require the business associate to do the following: 
