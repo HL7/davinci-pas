@@ -1208,7 +1208,7 @@
     }],
     "key" : "spec-58",
     "conformance" : ["SHALL"],
-    "requirement" : "The Subscription filter criteria **SHALL** be org-identifier = [sending system identifier]."
+    "requirement" : "The Subscription filter criteria **SHALL** be orgIdentifier = [sending system identifier]."
   },
   {
     "extension" : [{

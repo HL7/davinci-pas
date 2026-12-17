@@ -24,7 +24,7 @@
   ],
   "canFilterBy": [
     {
-      "description": "The id of the requesting provider organization.",
+      "description": "The identifier of the system sending the prior authorization requests.",
       "filterParameter": "orgIdentifier",
       "comparator": ["eq"] 
     }
