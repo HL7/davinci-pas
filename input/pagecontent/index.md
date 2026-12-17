@@ -80,10 +80,10 @@ In some situations, the payer community requires additional constraints or needs
 </p>
 
 In addition, this guide uses content from the following FHIR-related specifications and implementation guides:
-* [Subscriptions R5 Backport]({{site.data.fhir.ver.subscriptions}})
-* [Da Vinci CRD]({{site.data.fhir.ver.crd}})
-* [Da Vinci DTR]({{site.data.fhir.ver.dtr}})
-* [Da Vinci CDex]({{site.data.fhir.ver.cdex}})
+* [Subscriptions R5 Backport 1.1.0]({{site.data.fhir.ver.subscriptions}})
+* [Da Vinci CRD 2.2.1]({{site.data.fhir.ver.crd}})
+* [Da Vinci DTR 2.2.0](https://hl7.org/fhir/us/davinci-dtr/2.2.0)
+* [Da Vinci CDex 2.1.0]({{site.data.fhir.ver.cdex}})
 
 In addition, this guide also relies on a number of parent implementation guides:
 
