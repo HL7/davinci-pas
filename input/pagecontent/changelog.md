@@ -24,6 +24,14 @@ Here is a list of JIRA issues that were applied in this technical correction:
 * [FHIR-60265](https://jira.hl7.org/browse/FHIR-60265) - Corrected the introduction of the PAS Claim profile *(correction)* [link](StructureDefinition-profile-claim.html)
 * [FHIR-60266](https://jira.hl7.org/browse/FHIR-60266) - Corrected the introduction of the Subscription Topic *(correction)* [link](SubscriptionTopic-PASSubscriptionTopic.html)
 * [FHIR-60267](https://jira.hl7.org/browse/FHIR-60267) - Removed a reference to a diagram that does not exist *(correction)* [link](additionalinfo.html)
+* [FHIR-60268](https://jira.hl7.org/browse/FHIR-60268) - Fixed broken links *(correction)*
+* [FHIR-60269](https://jira.hl7.org/browse/FHIR-60269) - Fixed wording and naming inconsistencies *(correction)*
+* [FHIR-60270](https://jira.hl7.org/browse/FHIR-60270) - Fixed grammatical errors *(correction)*
+* [FHIR-60272](https://jira.hl7.org/browse/FHIR-60272) - Fixed Markdown rendering problems *(correction)*
+* [FHIR-60273](https://jira.hl7.org/browse/FHIR-60273) - Fixed punctuation problems *(correction)*
+* [FHIR-60274](https://jira.hl7.org/browse/FHIR-60274) - Fixed spelling errors *(correction)*
+* [FHIR-60275](https://jira.hl7.org/browse/FHIR-60275) - Source-only clean-up *(correction)*
+* [FHIR-60276](https://jira.hl7.org/browse/FHIR-60276) - Removed a stale ballot note and updated copyright years, page metadata and the change log *(correction)*
 * [FHIR-60293](https://jira.hl7.org/browse/FHIR-60293) - Updated configuration and artifact metadata, including dependencies and artifact statuses *(correction)*
 * [FHIR-60299](https://jira.hl7.org/browse/FHIR-60299) - Replaced retired or invalid HCPCS Level II codes in Claim examples *(correction)* [Homecare](Claim-HomecareAuthorizationExample.html) [Homecare Update](Claim-HomecareAuthorizationUpdateExample.html)
 * [FHIR-60325](https://jira.hl7.org/browse/FHIR-60325) - Corrected the code system for CPT codes in Claim examples *(correction)* [Medical Services](Claim-MedicalServicesAuthorizationExample.html) [Surgical](Claim-SurgicalAuthorizationRequestExample.html)
