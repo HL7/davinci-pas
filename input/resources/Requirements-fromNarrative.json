@@ -1015,7 +1015,7 @@
     }],
     "key" : "spec-37",
     "conformance" : ["SHALL"],
-    "requirement" : "The details of what was actually item **SHALL** be returned in the ClaimResponse.addItem."
+    "requirement" : "The details of what was actually authorized **SHALL** be returned in the ClaimResponse.addItem."
   },
   {
     "extension" : [{
@@ -1054,8 +1054,8 @@
       "valueId" : "payer"
     }],
     "key" : "spec-41",
-    "conformance" : ["SHOULD"],
-    "requirement" : "NOTE: These errors **SHOULD** not be returned to the provider but **SHOULD** be reviewed and addressed by technical staff."
+    "conformance" : ["SHOULD-NOT", "SHOULD"],
+    "requirement" : "NOTE: These errors **SHOULD NOT** be returned to the provider but **SHOULD** be reviewed and addressed by technical staff."
   },
   {
     "extension" : [{
