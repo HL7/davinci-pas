@@ -36,7 +36,7 @@ The full set of profiles defined in this implementation guide can be found by fo
 #### Summary
 **NOTE**: FHIR uses a pair of resources called Claim and ClaimResponse for multiple purposes - they are used for actual claim submission, but they are *also* used for managing prior authorizations and pre-determinations.  These are distinguished by the Claim.use code.  **All references to Claim and ClaimResponse in this implementation guide are using it for the prior authorization purpose. In any element description, where tense is part of the description, it is intended to be interpreted in the context of a prior authorization. An example would be "Product or service provided" which is intended to be interpreted as the product or service being requested to be authorized.** 
 
-The primary interaction supported by this implementation guide is submitting a prior authorization request and receiving back a response.  To perform this, a [PASBundle](StructureDefinition-profile-pas-request-bundle.html) resource is constructed by the client (EHR) system.  That Bundle will contain a [Claim](StructureDefinition-profile-claim.html) resource (which FHIR uses to submit prior authorization requests), together with various referenced resources needed to support the population of the 5010 version of the ASC X12N 278 prior authorization request and the 6020 version of the ASC X12N 275 additional documentation transactions.
+The primary interaction supported by this implementation guide is submitting a prior authorization request and receiving back a response.  To perform this, a [PAS Request Bundle](StructureDefinition-profile-pas-request-bundle.html) resource is constructed by the client (EHR) system.  That Bundle will contain a [Claim](StructureDefinition-profile-claim.html) resource (which FHIR uses to submit prior authorization requests), together with various referenced resources needed to support the population of the 5010 version of the ASC X12N 278 prior authorization request and the 6020 version of the ASC X12N 275 additional documentation transactions.
 
 {::options parse_block_html="false" /}
 <figure>
@@ -131,9 +131,6 @@ Joe Smith is a subscriber to Maryland Capital Insurance Company. During a regula
 </p>
 
 #### Prior Authorization Transaction Error Handling
->This section was added in the May 2022 ballot of PAS and we are seeking balloter feedback on it.
-{: .stu-note}
-
 The need for predictable exchanges of transaction error conditions with PAS to exchange information between providers, intermediaries and payers cannot be overstated.  This section describes the various error conditions the PAS exchange may encounter and the appropriate method of reporting them to the initiating provider. §spec-38^client,payer:Recipients of the transactions **SHOULD** respond as indicated below and senders of the transaction **SHOULD** look for the following responses and then take appropriate actions.§
 
 Business errors that are a part of the processing of the 278 payload, e.g., in the AAA segments, are represented in the mapping to the response bundle.

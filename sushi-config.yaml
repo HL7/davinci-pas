@@ -130,6 +130,9 @@ pages:
         valueCode: trial-use
   credits.md:
     title: Project and Participants
+    extension:
+      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+        valueCode: informative
   epaWorkflow.md:
     extension:
       - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
@@ -187,6 +190,9 @@ pages:
     title: Downloads
   changelog.md:
     title: Change Log
+    extension:
+      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+        valueCode: informative
 
 menu:
   IG Home: index.html

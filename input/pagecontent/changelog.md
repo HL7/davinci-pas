@@ -136,7 +136,6 @@ This version includes changes due to comments raised by the community since 2.1.
 * [FHIR-48458](https://jira.hl7.org/browse/FHIR-48458) - US Core QuestionnaireResponse was added to the Claim.supportingInfo\[additionalInformation\].value\[x\] options.  Sentence also added section 7.2.2 *(clarification)* [link](StructureDefinition-profile-claim.html)
 * [FHIR-48835](https://jira.hl7.org/browse/FHIR-48835) - Updated QuestionnaireContext invariant *(correction)* [link](StructureDefinition-profile-task.html)
 * [FHIR-48890](https://jira.hl7.org/browse/FHIR-48890) - Updated comment on ClaimResponse.item.itemSequence *(clarification)* [link](StructureDefinition-profile-claimresponse.html)
-* [FHIR-48890](https://jira.hl7.org/browse/FHIR-48890) - Updated comment on ClaimResponse.item.itemSequence *(clarification)* [link](StructureDefinition-profile-claimresponse.html)
 * [FHIR-49019](https://jira.hl7.org/browse/FHIR-49019) - Added clarification about requested information in prior authorizations *(clarification)* [link](specification.html#FHIR-49019)
 * [FHIR-49086](https://jira.hl7.org/browse/FHIR-49086) - Clarified necessary support for rest-hook *(correction)* [link](specification.html#FHIR-49086)
 * [FHIR-49093](https://jira.hl7.org/browse/FHIR-49093) - Added clarification about the inquire operation while waiting for results *(clarification)* [link](specification.html#FHIR-49093)
@@ -203,7 +202,7 @@ This version includes changes due to comments raised by the community since 2.1.
 * [FHIR-51534](https://jira.hl7.org/browse/FHIR-51534) - Moved processNote and item.noteNumber from InquiryResponse to ClaimResponseBase *(correction)* [link](StructureDefinition-profile-claimresponse.html)
 
 ### Version = 2.1.0
-This version updates the guide to be compliant with US Core v3.1.0, v6.0.1, and v7.0.0.  It also includes changes due to comments raised by the community since the introduction of 2.0.0.
+This version updates the guide to be compliant with US Core v3.1.1, v6.1.0, and v7.0.0.  It also includes changes due to comments raised by the community since the introduction of 2.0.0.
 
 #### JIRA Issues Applied
 * [FHIR-48674](https://jira.hl7.org/browse/FHIR-48674) - Provide guidance on workflow if responses/notifications get lost
@@ -242,7 +241,7 @@ This version updates the guide to be compliant with US Core v3.1.0, v6.0.1, and 
 * [FHIR-48589](https://jira.hl7.org/browse/FHIR-48589) - payers need to implement PAs for ALL services
 
 ### Version = 2.1.0-preview
-This version updates the guide to be compliant with US Core v3.1.0, v6.0.1, and v7.0.0.  It also includes changes due to comments raised by the community since the introduction of 2.0.0.
+This version updates the guide to be compliant with US Core v3.1.1, v6.1.0, and v7.0.0.  It also includes changes due to comments raised by the community since the introduction of 2.0.0.
 
 #### JIRA Issues Applied
 * [FHIR-48478](https://jira.hl7.org/browse/FHIR-48478) - Update Task Profile
